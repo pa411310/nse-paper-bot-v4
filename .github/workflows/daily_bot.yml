@@ -1,0 +1,43 @@
+name: Dual-Mode All-NSE Paper Trading Bot v4.1
+
+on:
+  schedule:
+    # Mon-Fri IST: 10:30 AM (Radar), 1:00 PM (Radar), 3:15 PM (EOD Buy/SL), 3:45 PM (Final EOD)
+    - cron: '0 5 * * 1-5'
+    - cron: '30 7 * * 1-5'
+    - cron: '45 9 * * 1-5'
+    - cron: '15 10 * * 1-5'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  run-trading-bot:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run Dual-Mode Bot v4.1
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python bot.py
+
+      - name: Save Both Mode Logs & Report
+        run: |
+          git config --global user.name "NSE Paper Bot v4.1"
+          git config --global user.email "bot@users.noreply.github.com"
+          git add trades_individual.csv trades_master.csv REPORT.md nse_stocks.csv || true
+          git diff --staged --quiet || git commit -m "Auto-update v4.1 paper trades & report"
+          git pull --rebase origin main || true
+          git push
