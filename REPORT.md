@@ -1,8 +1,8 @@
 # Dual-Mode All-NSE Paper Trading Report (v4.1 Pro - EOD Precision)
-**Last Updated (IST):** 2026-12-01 17:24 IST | **Stocks Scanned:** 2069 NSE Equities
+**Last Updated (IST):** 2026-12-01 17:51 IST | **Stocks Scanned:** 2069 NSE Equities
 **Run Mode:** `EOD EXECUTION (Confirmed Candle Buys + Closing-Basis SL Active)`
 **Market Regime (Nifty 50 EMA + 18M ROC):** `BOTTOM ZONE AGGRESSIVE (100% Size | 18M ROC: 3.5%)`
-**Signal Funnel:** Raw (S1: 4 | S2: 4 | S3: 0 | S4: 11) -> Master Clean: 8 -> Fundamental Passed: 6 -> Master Bought: 6
+**Signal Funnel:** Raw (S1: 4 | S2: 4 | S3: 0 | S4: 11) -> Master Clean: 2 -> Fundamental Passed: 0 -> Master Bought: 0
 
 ---
 ## MODE 1: Individual 4 Strategies (Unlimited Slots - Rs. 20,000/Trade)
@@ -52,12 +52,12 @@
 | 2026-12-01 | S4_20EMA_Momentum_Pullback | **LOTUSDEV.NS** | MC:11237Cr,PE:38,ROE:16%,DE:0.06 | 229.94 | 229.94 | 210.57 | 272.55 | +0 (+0.0%) |
 | 2026-12-01 | S4_20EMA_Momentum_Pullback | **VMART.NS** | MC:6275Cr,Inst:36% | 788.5 | 788.5 | 741.57 | 891.75 | +0 (+0.0%) |
 | 2026-12-01 | S4_20EMA_Momentum_Pullback | **AVADHSUGAR.NS** | MC:1825Cr,PE:22,DE:0.37 | 911.9 | 911.9 | 830.53 | 1090.92 | +0 (+0.0%) |
-| 2026-12-01 | CONFLUENCE:S1+S4 | **SCHNEIDER.NS** | MC:27176Cr | 1136.6 | 1136.6 | 1046.06 | 1362.96 | +0 (+0.0%) |
+| 2026-12-01 | CONFLUENCE:S1+S4 | **SCHNEIDER.NS** | MC:27176Cr | 1136.6 | 1136.6 | 1046.06 | 1362.96 | -0 (-0.0%) |
 | 2026-12-01 | S1_Master_Breakout_VCP | **ZENTEC.NS** | MC:17173Cr | 1909.3 | 1909.3 | 1786.02 | 2217.5 | +0 (+0.0%) |
 | 2026-12-01 | S4_20EMA_Momentum_Pullback | **BBOX.NS** | MC:16609Cr | 935.25 | 935.25 | 859.62 | 1101.63 | +0 (+0.0%) |
 | 2026-12-01 | S4_20EMA_Momentum_Pullback | **GESHIP.NS** | MC:21791Cr | 1627.3 | 1627.3 | 1535.49 | 1829.28 | +0 (+0.0%) |
-| 2026-12-01 | S4_20EMA_Momentum_Pullback | **AZAD.NS** | MC:16547Cr | 2562.2 | 2562.2 | 2369.28 | 2986.63 | +0 (+0.0%) |
-| 2026-12-01 | S2_MACD_200EMA_Bounce | **CASTROLIND.NS** | MC:18947Cr | 191.56 | 191.56 | 182.57 | 209.54 | +0 (+0.0%) |
+| 2026-12-01 | S4_20EMA_Momentum_Pullback | **AZAD.NS** | MC:16547Cr | 2562.2 | 2562.2 | 2369.28 | 2986.63 | -0 (-0.0%) |
+| 2026-12-01 | S2_MACD_200EMA_Bounce | **CASTROLIND.NS** | MC:18947Cr | 191.56 | 191.56 | 182.57 | 209.54 | -0 (-0.0%) |
 
 ### Mode 2 Closed Trades (Latest 30)
 
