@@ -1,8 +1,8 @@
 # Dual-Mode All-NSE Paper Trading Report (v4.1 Pro - EOD Precision)
-**Last Updated (IST):** 2026-12-01 15:42 IST | **Stocks Scanned:** 2069 NSE Equities
+**Last Updated (IST):** 2026-12-01 17:24 IST | **Stocks Scanned:** 2069 NSE Equities
 **Run Mode:** `EOD EXECUTION (Confirmed Candle Buys + Closing-Basis SL Active)`
 **Market Regime (Nifty 50 EMA + 18M ROC):** `BOTTOM ZONE AGGRESSIVE (100% Size | 18M ROC: 3.5%)`
-**Signal Funnel:** Raw (S1: 4 | S2: 4 | S3: 0 | S4: 11) -> Master Clean: 15 -> Fundamental Passed: 7 -> Master Bought: 7
+**Signal Funnel:** Raw (S1: 4 | S2: 4 | S3: 0 | S4: 11) -> Master Clean: 8 -> Fundamental Passed: 6 -> Master Bought: 6
 
 ---
 ## MODE 1: Individual 4 Strategies (Unlimited Slots - Rs. 20,000/Trade)
@@ -19,7 +19,7 @@
 ## MODE 2: Master Smart Bot v4.1 (Strict Fundamentals + Wider Confluence SL)
 | Portfolio | Total | Open | Closed | Win Rate | Deployed (Rs.) | Realized (Rs.) | Unrealized (Rs.) | Overall ROI | Mature ROI (Ex-Today) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **MASTER SMART BOT (v4.1)** | 25 | 25 | 0 | 0.0% (0W/0L) | 1,217,991 | +0 | +3,712 | +0.30% | **+0.43%** |
+| **MASTER SMART BOT (v4.1)** | 31 | 31 | 0 | 0.0% (0W/0L) | 1,513,573 | +0 | +3,712 | +0.25% | **+0.43%** |
 
 **Mode 2 Quality Check:** Net P&L: Rs. +3,712 | Mature Capital: Rs. 873,058 | Avg Win: +0.0% vs Avg Loss: +0.0%
 
@@ -46,12 +46,18 @@
 | 2026-11-30 | S1_Master_Breakout_VCP | **FEDERALBNK.NS** | MC:93301Cr,PE:18,Inst:60% | 377.6 | 363.0 | 358.07 | 426.42 | -1927 (-3.9%) |
 | 2026-11-30 | S4_20EMA_Momentum_Pullback | **AUROPHARMA.NS** | MC:106905Cr,PE:27,DE:0.22,Inst:30% | 1858.0 | 1852.1 | 1774.08 | 2042.62 | -153 (-0.3%) |
 | 2026-12-01 | S2_MACD_200EMA_Bounce | **SHRIPISTON.NS** | MC:20229Cr,PE:33,ROE:17%,DE:0.31,Inst:18% | 4361.1 | 4361.1 | 3946.8 | 5189.71 | +0 (+0.0%) |
-| 2026-12-01 | S2_MACD_200EMA_Bounce | **KPIL.NS** | MC:22859Cr,PE:19,ROE:15%,DE:0.34,Inst:49% | 1338.6 | 1338.6 | 1272.17 | 1471.46 | +0 (+0.0%) |
+| 2026-12-01 | S2_MACD_200EMA_Bounce | **KPIL.NS** | MC:22859Cr,PE:19,ROE:15%,DE:0.34,Inst:49% | 1338.6 | 1338.6 | 1272.17 | 1471.46 | -0 (-0.0%) |
 | 2026-12-01 | S4_20EMA_Momentum_Pullback | **RGL.NS** | MC:1622Cr,PE:18,DE:0.46 | 150.94 | 150.94 | 136.6 | 182.49 | +0 (+0.0%) |
-| 2026-12-01 | S1_Master_Breakout_VCP | **SHYAMMETL.NS** | MC:38701Cr,PE:29,DE:0.10,Inst:27% | 1390.2 | 1390.2 | 1295.21 | 1627.68 | +0 (+0.0%) |
+| 2026-12-01 | S1_Master_Breakout_VCP | **SHYAMMETL.NS** | MC:38701Cr,PE:29,DE:0.10,Inst:27% | 1390.2 | 1390.2 | 1295.21 | 1627.68 | -0 (-0.0%) |
 | 2026-12-01 | S4_20EMA_Momentum_Pullback | **LOTUSDEV.NS** | MC:11237Cr,PE:38,ROE:16%,DE:0.06 | 229.94 | 229.94 | 210.57 | 272.55 | +0 (+0.0%) |
 | 2026-12-01 | S4_20EMA_Momentum_Pullback | **VMART.NS** | MC:6275Cr,Inst:36% | 788.5 | 788.5 | 741.57 | 891.75 | +0 (+0.0%) |
 | 2026-12-01 | S4_20EMA_Momentum_Pullback | **AVADHSUGAR.NS** | MC:1825Cr,PE:22,DE:0.37 | 911.9 | 911.9 | 830.53 | 1090.92 | +0 (+0.0%) |
+| 2026-12-01 | CONFLUENCE:S1+S4 | **SCHNEIDER.NS** | MC:27176Cr | 1136.6 | 1136.6 | 1046.06 | 1362.96 | +0 (+0.0%) |
+| 2026-12-01 | S1_Master_Breakout_VCP | **ZENTEC.NS** | MC:17173Cr | 1909.3 | 1909.3 | 1786.02 | 2217.5 | +0 (+0.0%) |
+| 2026-12-01 | S4_20EMA_Momentum_Pullback | **BBOX.NS** | MC:16609Cr | 935.25 | 935.25 | 859.62 | 1101.63 | +0 (+0.0%) |
+| 2026-12-01 | S4_20EMA_Momentum_Pullback | **GESHIP.NS** | MC:21791Cr | 1627.3 | 1627.3 | 1535.49 | 1829.28 | +0 (+0.0%) |
+| 2026-12-01 | S4_20EMA_Momentum_Pullback | **AZAD.NS** | MC:16547Cr | 2562.2 | 2562.2 | 2369.28 | 2986.63 | +0 (+0.0%) |
+| 2026-12-01 | S2_MACD_200EMA_Bounce | **CASTROLIND.NS** | MC:18947Cr | 191.56 | 191.56 | 182.57 | 209.54 | +0 (+0.0%) |
 
 ### Mode 2 Closed Trades (Latest 30)
 
@@ -106,23 +112,23 @@ _No closed Master trades yet._
 | 2026-11-30 | S4_20EMA_Momentum_Pullback | **WEWORK.NS** | 708.0 | 709.8 | 666.33 | 799.67 | +50 (+0.2%) |
 | 2026-11-30 | S4_20EMA_Momentum_Pullback | **GRAPHITE.NS** | 807.6 | 813.65 | 762.07 | 907.76 | +145 (+0.8%) |
 | 2026-12-01 | S1_Master_Breakout_VCP | **ZENTEC.NS** | 1909.3 | 1909.3 | 1786.02 | 2217.5 | +0 (+0.0%) |
-| 2026-12-01 | S1_Master_Breakout_VCP | **SHYAMMETL.NS** | 1390.2 | 1390.2 | 1295.21 | 1627.68 | +0 (+0.0%) |
-| 2026-12-01 | S1_Master_Breakout_VCP | **SCHNEIDER.NS** | 1136.6 | 1136.6 | 1046.06 | 1362.96 | +0 (+0.0%) |
+| 2026-12-01 | S1_Master_Breakout_VCP | **SHYAMMETL.NS** | 1390.2 | 1390.2 | 1295.21 | 1627.68 | -0 (-0.0%) |
+| 2026-12-01 | S1_Master_Breakout_VCP | **SCHNEIDER.NS** | 1136.6 | 1136.6 | 1046.06 | 1362.96 | -0 (-0.0%) |
 | 2026-12-01 | S2_MACD_200EMA_Bounce | **SHRIPISTON.NS** | 4361.1 | 4361.1 | 3946.8 | 5189.71 | +0 (+0.0%) |
-| 2026-12-01 | S2_MACD_200EMA_Bounce | **KPIL.NS** | 1338.6 | 1338.6 | 1272.17 | 1471.46 | +0 (+0.0%) |
+| 2026-12-01 | S2_MACD_200EMA_Bounce | **KPIL.NS** | 1338.6 | 1338.6 | 1272.17 | 1471.46 | -0 (-0.0%) |
 | 2026-12-01 | S2_MACD_200EMA_Bounce | **TNPETRO.NS** | 112.5 | 112.5 | 104.13 | 129.23 | +0 (+0.0%) |
-| 2026-12-01 | S2_MACD_200EMA_Bounce | **CASTROLIND.NS** | 191.56 | 191.56 | 182.57 | 209.54 | +0 (+0.0%) |
+| 2026-12-01 | S2_MACD_200EMA_Bounce | **CASTROLIND.NS** | 191.56 | 191.56 | 182.57 | 209.54 | -0 (-0.0%) |
 | 2026-12-01 | S4_20EMA_Momentum_Pullback | **RGL.NS** | 150.94 | 150.94 | 136.6 | 182.49 | +0 (+0.0%) |
 | 2026-12-01 | S4_20EMA_Momentum_Pullback | **VMART.NS** | 788.5 | 788.5 | 741.57 | 891.75 | +0 (+0.0%) |
 | 2026-12-01 | S4_20EMA_Momentum_Pullback | **MMP.NS** | 478.95 | 478.95 | 433.45 | 579.05 | +0 (+0.0%) |
-| 2026-12-01 | S4_20EMA_Momentum_Pullback | **SCHNEIDER.NS** | 1136.6 | 1136.6 | 1055.11 | 1315.87 | +0 (+0.0%) |
-| 2026-12-01 | S4_20EMA_Momentum_Pullback | **ADOR.NS** | 1468.7 | 1468.7 | 1377.37 | 1669.62 | +0 (+0.0%) |
+| 2026-12-01 | S4_20EMA_Momentum_Pullback | **SCHNEIDER.NS** | 1136.6 | 1136.6 | 1055.11 | 1315.87 | -0 (-0.0%) |
+| 2026-12-01 | S4_20EMA_Momentum_Pullback | **ADOR.NS** | 1468.7 | 1468.7 | 1377.37 | 1669.62 | -0 (-0.0%) |
 | 2026-12-01 | S4_20EMA_Momentum_Pullback | **BBOX.NS** | 935.25 | 935.25 | 859.62 | 1101.63 | +0 (+0.0%) |
 | 2026-12-01 | S4_20EMA_Momentum_Pullback | **AVADHSUGAR.NS** | 911.9 | 911.9 | 830.53 | 1090.92 | +0 (+0.0%) |
 | 2026-12-01 | S4_20EMA_Momentum_Pullback | **KOPRAN.NS** | 285.95 | 285.95 | 258.78 | 345.71 | +0 (+0.0%) |
 | 2026-12-01 | S4_20EMA_Momentum_Pullback | **GESHIP.NS** | 1627.3 | 1627.3 | 1535.49 | 1829.28 | +0 (+0.0%) |
 | 2026-12-01 | S4_20EMA_Momentum_Pullback | **LOTUSDEV.NS** | 229.94 | 229.94 | 210.57 | 272.55 | +0 (+0.0%) |
-| 2026-12-01 | S4_20EMA_Momentum_Pullback | **AZAD.NS** | 2562.2 | 2562.2 | 2369.28 | 2986.63 | +0 (+0.0%) |
+| 2026-12-01 | S4_20EMA_Momentum_Pullback | **AZAD.NS** | 2562.2 | 2562.2 | 2369.28 | 2986.63 | -0 (-0.0%) |
 
 ### Mode 1 Closed Trades (Latest 30)
 
