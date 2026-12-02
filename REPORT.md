@@ -1,143 +1,152 @@
 # Dual-Mode All-NSE Paper Trading Report (v4.1 Pro - EOD Precision)
-**Last Updated (IST):** 2026-12-02 12:28 IST | **Stocks Scanned:** 2067 NSE Equities
-**Run Mode:** `INTRADAY RADAR (Watchlist + Live P&L + Target/Crash Monitor Only)`
-**Market Regime (Nifty 50 EMA + 18M ROC):** `BOTTOM ZONE AGGRESSIVE (100% Size | 18M ROC: 0.2%)`
-**Signal Funnel:** Raw (S1: 0 | S2: 0 | S3: 0 | S4: 1) -> Master Clean: 1 -> Fundamental Passed: 0 -> Master Bought: 0
-
----
-## LIVE EARLY WATCHLIST (Intraday Radar - Auto-Buy Waits for 3:15 PM Confirmation)
-| Trigger | Stock | Live Price | Day Chg | Vol vs 30MA | Tentative SL | Tentative Target |
-| :--- | :--- | :---: | :---: | :---: | :---: | :---: |
-| S4_20EMA_Momentum_Pullback | **PATELRMART.NS** | 238.07 | +3.1% | 1.4x | 222.10 | 273.20 |
+**Last Updated (IST):** 2026-12-02 15:32 IST | **Stocks Scanned:** 2067 NSE Equities
+**Run Mode:** `EOD EXECUTION (Confirmed Candle Buys + Closing-Basis SL Active)`
+**Market Regime (Nifty 50 EMA + 18M ROC):** `BOTTOM ZONE AGGRESSIVE (100% Size | 18M ROC: 0.6%)`
+**Signal Funnel:** Raw (S1: 4 | S2: 3 | S3: 0 | S4: 7) -> Master Clean: 11 -> Fundamental Passed: 3 -> Master Bought: 3
 
 ---
 ## MODE 1: Individual 4 Strategies (Unlimited Slots - Rs. 20,000/Trade)
 | Strategy | Total | Open | Closed | Win Rate | Deployed (Rs.) | Realized (Rs.) | Unrealized (Rs.) | Overall ROI | Mature ROI (Ex-Today) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **S1_Master_Breakout_VCP** | 18 | 18 | 0 | 0.0% (0W/0L) | 333,118 | +0 | -3,401 | -1.02% | **-1.02%** |
-| **S2_MACD_200EMA_Bounce** | 5 | 5 | 0 | 0.0% (0W/0L) | 95,841 | +0 | +363 | +0.38% | **+0.38%** |
-| **S3_Channel_Support_Swing** | 1 | 1 | 0 | 0.0% (0W/0L) | 19,659 | +0 | +690 | +3.51% | **+3.51%** |
-| **S4_20EMA_Momentum_Pullback** | 38 | 37 | 1 | 0.0% (0W/1L) | 729,875 | -972 | -2,848 | -0.52% | **-0.52%** |
+| **S1_Master_Breakout_VCP** | 21 | 20 | 1 | 0.0% (0W/1L) | 389,869 | -1,071 | -1,244 | -0.59% | **-0.69%** |
+| **S2_MACD_200EMA_Bounce** | 8 | 8 | 0 | 0.0% (0W/0L) | 154,909 | +0 | +50 | +0.03% | **+0.05%** |
+| **S3_Channel_Support_Swing** | 1 | 1 | 0 | 0.0% (0W/0L) | 19,659 | +0 | +525 | +2.67% | **+2.67%** |
+| **S4_20EMA_Momentum_Pullback** | 44 | 43 | 1 | 0.0% (0W/1L) | 849,423 | -972 | -110 | -0.13% | **-0.15%** |
 
-**Mode 1 Total:** Net P&L: Rs. -6,167 | Overall ROI: -0.52% | Mature ROI: **-0.52%** | Avg Win: +0.0% vs Avg Loss: -5.3%
+**Mode 1 Total:** Net P&L: Rs. -2,822 | Overall ROI: -0.20% | Mature ROI: **-0.24%** | Avg Win: +0.0% vs Avg Loss: -5.4%
 
 ---
 ## MODE 2: Master Smart Bot v4.1 (Strict Fundamentals + Wider Confluence SL)
 | Portfolio | Total | Open | Closed | Win Rate | Deployed (Rs.) | Realized (Rs.) | Unrealized (Rs.) | Overall ROI | Mature ROI (Ex-Today) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **MASTER SMART BOT (v4.1)** | 31 | 31 | 0 | 0.0% (0W/0L) | 1,513,573 | +0 | -5,993 | -0.40% | **-0.40%** |
+| **MASTER SMART BOT (v4.1)** | 34 | 33 | 1 | 0.0% (0W/1L) | 1,662,523 | -2,719 | -1,148 | -0.23% | **-0.26%** |
 
-**Mode 2 Quality Check:** Net P&L: Rs. -5,993 | Mature Capital: Rs. 1,513,573 | Avg Win: +0.0% vs Avg Loss: +0.0%
+**Mode 2 Quality Check:** Net P&L: Rs. -3,867 | Mature Capital: Rs. 1,513,573 | Avg Win: +0.0% vs Avg Loss: -5.5%
 
 ### Mode 2 Active Positions (Master Bot v4.1)
 
 | Date | Trigger | Stock | Fundamentals | Buy | Current | SL (Close) | Target | P&L |
 | :--- | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
-| 2026-11-30 | S2_MACD_200EMA_Bounce | **ADOR.NS** | MC:2463Cr,PE:21,ROE:22%,DE:0.05,Inst:12% | 1415.8 | 1452.2 | 1303.59 | 1640.22 | +1274 (+2.6%) |
-| 2026-11-30 | CONFLUENCE:S1+S4 | **NRBBEARING.NS** | MC:4588Cr,PE:32,DE:0.20,Inst:26% | 473.4 | 473.05 | 432.22 | 576.35 | -37 (-0.1%) |
-| 2026-11-30 | CONFLUENCE:S1+S4 | **VADILALIND.NS** | MC:5359Cr,PE:22,ROE:27%,DE:0.27 | 7457.0 | 7826.0 | 6949.8 | 8572.84 | +2214 (+5.0%) |
-| 2026-11-30 | S4_20EMA_Momentum_Pullback | **COFORGE.NS** | MC:93048Cr,PE:41,DE:0.27,Inst:59% | 2099.9 | 2051.1 | 1946.02 | 2438.43 | -1122 (-2.3%) |
-| 2026-11-30 | CONFLUENCE:S1+S4 | **GRASIM.NS** | MC:219697Cr,PE:45,Inst:22% | 3239.0 | 3115.3 | 3086.82 | 3615.75 | -1856 (-3.8%) |
-| 2026-11-30 | CONFLUENCE:S1+S4 | **MOTHERSON.NS** | MC:183835Cr,PE:39,DE:0.48,Inst:27% | 172.93 | 165.37 | 160.41 | 202.29 | -2185 (-4.4%) |
-| 2026-11-30 | CONFLUENCE:S1+S4 | **KAPSTON.NS** | MC:1690Cr,ROE:25% | 555.6 | 580.2 | 520.67 | 642.92 | +2189 (+4.4%) |
-| 2026-11-30 | S4_20EMA_Momentum_Pullback | **JSWSTEEL.NS** | MC:325356Cr,PE:11,ROE:32%,DE:0.62,Inst:17% | 1332.4 | 1317.3 | 1272.44 | 1464.31 | -559 (-1.1%) |
-| 2026-11-30 | S1_Master_Breakout_VCP | **PETRONET.NS** | MC:50250Cr,PE:11,ROE:20%,DE:0.09,Inst:28% | 335.0 | 328.9 | 319.93 | 372.69 | -909 (-1.8%) |
-| 2026-11-30 | S1_Master_Breakout_VCP | **BAJAJHLDNG.NS** | MC:139762Cr,PE:15,Inst:13% | 12558.0 | 12167.0 | 11759.96 | 14553.1 | -1173 (-3.1%) |
-| 2026-11-30 | S4_20EMA_Momentum_Pullback | **GROWW.NS** | MC:139398Cr,ROE:28%,DE:0.66,Inst:44% | 224.44 | 225.75 | 210.91 | 254.2 | +291 (+0.6%) |
-| 2026-11-30 | S1_Master_Breakout_VCP | **THELEELA.NS** | MC:23705Cr,PE:38,DE:0.28,Inst:13% | 709.85 | 723.2 | 661.03 | 831.9 | +934 (+1.9%) |
-| 2026-11-30 | S4_20EMA_Momentum_Pullback | **JASH.NS** | MC:3358Cr,PE:37,ROE:18%,DE:0.18 | 531.5 | 520.65 | 488.8 | 625.44 | -1020 (-2.0%) |
-| 2026-11-30 | S3_Channel_Support_Swing | **NILKAMAL.NS** | MC:2943Cr,PE:18,DE:0.27,Inst:13% | 1965.9 | 2034.9 | 1805.24 | 2257.2 | +1725 (+3.5%) |
-| 2026-11-30 | S1_Master_Breakout_VCP | **MANKIND.NS** | MC:112771Cr,DE:0.30,Inst:19% | 2730.0 | 2709.4 | 2604.02 | 3044.96 | -371 (-0.8%) |
-| 2026-11-30 | S4_20EMA_Momentum_Pullback | **GAIL.NS** | MC:125340Cr,DE:0.25,Inst:29% | 190.63 | 188.6 | 182.05 | 209.5 | -532 (-1.1%) |
-| 2026-11-30 | S1_Master_Breakout_VCP | **FEDERALBNK.NS** | MC:93301Cr,PE:18,Inst:60% | 377.6 | 357.35 | 358.07 | 426.42 | -2673 (-5.4%) |
-| 2026-11-30 | S4_20EMA_Momentum_Pullback | **AUROPHARMA.NS** | MC:106905Cr,PE:27,DE:0.22,Inst:30% | 1858.0 | 1827.9 | 1774.08 | 2042.62 | -783 (-1.6%) |
-| 2026-12-01 | S2_MACD_200EMA_Bounce | **SHRIPISTON.NS** | MC:20229Cr,PE:33,ROE:17%,DE:0.31,Inst:18% | 4361.1 | 4307.9 | 3946.8 | 5189.71 | -585 (-1.2%) |
-| 2026-12-01 | S2_MACD_200EMA_Bounce | **KPIL.NS** | MC:22859Cr,PE:19,ROE:15%,DE:0.34,Inst:49% | 1338.6 | 1329.4 | 1272.17 | 1471.46 | -340 (-0.7%) |
-| 2026-12-01 | S4_20EMA_Momentum_Pullback | **RGL.NS** | MC:1622Cr,PE:18,DE:0.46 | 150.94 | 150.5 | 136.6 | 182.49 | -146 (-0.3%) |
-| 2026-12-01 | S1_Master_Breakout_VCP | **SHYAMMETL.NS** | MC:38701Cr,PE:29,DE:0.10,Inst:27% | 1390.2 | 1362.2 | 1295.21 | 1627.68 | -980 (-2.0%) |
-| 2026-12-01 | S4_20EMA_Momentum_Pullback | **LOTUSDEV.NS** | MC:11237Cr,PE:38,ROE:16%,DE:0.06 | 229.94 | 230.9 | 210.57 | 272.55 | +208 (+0.4%) |
-| 2026-12-01 | S4_20EMA_Momentum_Pullback | **VMART.NS** | MC:6275Cr,Inst:36% | 788.5 | 809.2 | 741.57 | 891.75 | +1304 (+2.6%) |
-| 2026-12-01 | S4_20EMA_Momentum_Pullback | **AVADHSUGAR.NS** | MC:1825Cr,PE:22,DE:0.37 | 911.9 | 925.0 | 830.53 | 1090.92 | +707 (+1.4%) |
-| 2026-12-01 | CONFLUENCE:S1+S4 | **SCHNEIDER.NS** | MC:27176Cr | 1136.6 | 1104.4 | 1046.06 | 1362.96 | -1385 (-2.8%) |
-| 2026-12-01 | S1_Master_Breakout_VCP | **ZENTEC.NS** | MC:17173Cr | 1909.3 | 1930.0 | 1786.02 | 2217.5 | +538 (+1.1%) |
-| 2026-12-01 | S4_20EMA_Momentum_Pullback | **BBOX.NS** | MC:16609Cr | 935.25 | 924.2 | 859.62 | 1101.63 | -586 (-1.2%) |
-| 2026-12-01 | S4_20EMA_Momentum_Pullback | **GESHIP.NS** | MC:21791Cr | 1627.3 | 1663.0 | 1535.49 | 1829.28 | +1071 (+2.2%) |
-| 2026-12-01 | S4_20EMA_Momentum_Pullback | **AZAD.NS** | MC:16547Cr | 2562.2 | 2525.6 | 2369.28 | 2986.63 | -695 (-1.4%) |
-| 2026-12-01 | S2_MACD_200EMA_Bounce | **CASTROLIND.NS** | MC:18947Cr | 191.56 | 189.59 | 182.57 | 209.54 | -514 (-1.0%) |
+| 2026-11-30 | S2_MACD_200EMA_Bounce | **ADOR.NS** | MC:2463Cr,PE:21,ROE:22%,DE:0.05,Inst:12% | 1415.8 | 1436.6 | 1303.59 | 1640.22 | +728 (+1.5%) |
+| 2026-11-30 | CONFLUENCE:S1+S4 | **NRBBEARING.NS** | MC:4588Cr,PE:32,DE:0.20,Inst:26% | 473.4 | 470.85 | 432.22 | 576.35 | -268 (-0.5%) |
+| 2026-11-30 | CONFLUENCE:S1+S4 | **VADILALIND.NS** | MC:5359Cr,PE:22,ROE:27%,DE:0.27 | 7457.0 | 7849.0 | 6949.8 | 8572.84 | +2352 (+5.3%) |
+| 2026-11-30 | S4_20EMA_Momentum_Pullback | **COFORGE.NS** | MC:93048Cr,PE:41,DE:0.27,Inst:59% | 2099.9 | 2063.0 | 1946.02 | 2438.43 | -849 (-1.8%) |
+| 2026-11-30 | CONFLUENCE:S1+S4 | **GRASIM.NS** | MC:219697Cr,PE:45,Inst:22% | 3239.0 | 3112.0 | 3086.82 | 3615.75 | -1905 (-3.9%) |
+| 2026-11-30 | CONFLUENCE:S1+S4 | **MOTHERSON.NS** | MC:183835Cr,PE:39,DE:0.48,Inst:27% | 172.93 | 167.5 | 160.41 | 202.29 | -1569 (-3.1%) |
+| 2026-11-30 | CONFLUENCE:S1+S4 | **KAPSTON.NS** | MC:1690Cr,ROE:25% | 555.6 | 584.2 | 520.67 | 642.92 | +2545 (+5.2%) |
+| 2026-11-30 | S4_20EMA_Momentum_Pullback | **JSWSTEEL.NS** | MC:325356Cr,PE:11,ROE:32%,DE:0.62,Inst:17% | 1332.4 | 1322.5 | 1272.44 | 1464.31 | -366 (-0.7%) |
+| 2026-11-30 | S1_Master_Breakout_VCP | **PETRONET.NS** | MC:50250Cr,PE:11,ROE:20%,DE:0.09,Inst:28% | 335.0 | 331.4 | 319.93 | 372.69 | -536 (-1.1%) |
+| 2026-11-30 | S1_Master_Breakout_VCP | **BAJAJHLDNG.NS** | MC:139762Cr,PE:15,Inst:13% | 12558.0 | 12304.0 | 11759.96 | 14553.1 | -762 (-2.0%) |
+| 2026-11-30 | S4_20EMA_Momentum_Pullback | **GROWW.NS** | MC:139398Cr,ROE:28%,DE:0.66,Inst:44% | 224.44 | 226.12 | 210.91 | 254.2 | +373 (+0.8%) |
+| 2026-11-30 | S1_Master_Breakout_VCP | **THELEELA.NS** | MC:23705Cr,PE:38,DE:0.28,Inst:13% | 709.85 | 717.45 | 661.03 | 831.9 | +532 (+1.1%) |
+| 2026-11-30 | S4_20EMA_Momentum_Pullback | **JASH.NS** | MC:3358Cr,PE:37,ROE:18%,DE:0.18 | 531.5 | 520.6 | 488.8 | 625.44 | -1025 (-2.0%) |
+| 2026-11-30 | S3_Channel_Support_Swing | **NILKAMAL.NS** | MC:2943Cr,PE:18,DE:0.27,Inst:13% | 1965.9 | 2018.4 | 1805.24 | 2257.2 | +1312 (+2.7%) |
+| 2026-11-30 | S1_Master_Breakout_VCP | **MANKIND.NS** | MC:112771Cr,DE:0.30,Inst:19% | 2730.0 | 2723.1 | 2604.02 | 3044.96 | -124 (-0.2%) |
+| 2026-11-30 | S4_20EMA_Momentum_Pullback | **GAIL.NS** | MC:125340Cr,DE:0.25,Inst:29% | 190.63 | 189.44 | 182.05 | 209.5 | -312 (-0.6%) |
+| 2026-11-30 | S4_20EMA_Momentum_Pullback | **AUROPHARMA.NS** | MC:106905Cr,PE:27,DE:0.22,Inst:30% | 1858.0 | 1830.0 | 1774.08 | 2042.62 | -728 (-1.5%) |
+| 2026-12-01 | S2_MACD_200EMA_Bounce | **SHRIPISTON.NS** | MC:20229Cr,PE:33,ROE:17%,DE:0.31,Inst:18% | 4361.1 | 4298.2 | 3946.8 | 5189.71 | -692 (-1.4%) |
+| 2026-12-01 | S2_MACD_200EMA_Bounce | **KPIL.NS** | MC:22859Cr,PE:19,ROE:15%,DE:0.34,Inst:49% | 1338.6 | 1321.8 | 1272.17 | 1471.46 | -622 (-1.3%) |
+| 2026-12-01 | S4_20EMA_Momentum_Pullback | **RGL.NS** | MC:1622Cr,PE:18,DE:0.46 | 150.94 | 149.93 | 136.6 | 182.49 | -334 (-0.7%) |
+| 2026-12-01 | S1_Master_Breakout_VCP | **SHYAMMETL.NS** | MC:38701Cr,PE:29,DE:0.10,Inst:27% | 1390.2 | 1360.4 | 1295.21 | 1627.68 | -1043 (-2.1%) |
+| 2026-12-01 | S4_20EMA_Momentum_Pullback | **LOTUSDEV.NS** | MC:11237Cr,PE:38,ROE:16%,DE:0.06 | 229.94 | 228.93 | 210.57 | 272.55 | -219 (-0.4%) |
+| 2026-12-01 | S4_20EMA_Momentum_Pullback | **VMART.NS** | MC:6275Cr,Inst:36% | 788.5 | 816.1 | 741.57 | 891.75 | +1739 (+3.5%) |
+| 2026-12-01 | S4_20EMA_Momentum_Pullback | **AVADHSUGAR.NS** | MC:1825Cr,PE:22,DE:0.37 | 911.9 | 936.75 | 830.53 | 1090.92 | +1342 (+2.7%) |
+| 2026-12-01 | CONFLUENCE:S1+S4 | **SCHNEIDER.NS** | MC:27176Cr | 1136.6 | 1113.3 | 1046.06 | 1362.96 | -1002 (-2.0%) |
+| 2026-12-01 | S1_Master_Breakout_VCP | **ZENTEC.NS** | MC:17173Cr | 1909.3 | 1935.3 | 1786.02 | 2217.5 | +676 (+1.4%) |
+| 2026-12-01 | S4_20EMA_Momentum_Pullback | **BBOX.NS** | MC:16609Cr | 935.25 | 920.15 | 859.62 | 1101.63 | -800 (-1.6%) |
+| 2026-12-01 | S4_20EMA_Momentum_Pullback | **GESHIP.NS** | MC:21791Cr | 1627.3 | 1662.2 | 1535.49 | 1829.28 | +1047 (+2.1%) |
+| 2026-12-01 | S4_20EMA_Momentum_Pullback | **AZAD.NS** | MC:16547Cr | 2562.2 | 2560.9 | 2369.28 | 2986.63 | -25 (-0.1%) |
+| 2026-12-01 | S2_MACD_200EMA_Bounce | **CASTROLIND.NS** | MC:18947Cr | 191.56 | 189.21 | 182.57 | 209.54 | -613 (-1.2%) |
+| 2026-12-02 | S2_MACD_200EMA_Bounce | **SUNDRMFAST.NS** | MC:21468Cr,PE:34,DE:0.19,Inst:29% | 1021.7 | 1021.7 | 964.7 | 1135.7 | +0 (+0.0%) |
+| 2026-12-02 | S4_20EMA_Momentum_Pullback | **JAYKAY.NS** | MC:2979Cr,PE:14,DE:0.06 | 197.49 | 197.49 | 178.73 | 238.77 | +0 (+0.0%) |
+| 2026-12-02 | S4_20EMA_Momentum_Pullback | **CUB.NS** | MC:23451Cr,PE:15,Inst:57% | 236.7 | 236.7 | 219.54 | 274.45 | +0 (+0.0%) |
 
 ### Mode 2 Closed Trades (Latest 30)
 
-_No closed Master trades yet._
-
+| Buy Date | Sell Date | Trigger | Stock | Buy | Sell | Reason | Net P&L |
+| :--- | :--- | :--- | :--- | :---: | :---: | :--- | :---: |
+| 2026-11-30 | 2026-12-02 | S1_Master_Breakout_VCP | **FEDERALBNK.NS** | 377.6 | 357.0 | SL_HIT_CLOSE | -2719 (-5.5%) |
 
 ### Mode 1 Active Positions (Individual Lab v4.1)
 
 | Date | Strategy | Stock | Buy | Current | SL (Close) | Target | P&L |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
-| 2026-11-30 | S1_Master_Breakout_VCP | **NRBBEARING.NS** | 473.4 | 473.05 | 432.22 | 576.35 | -15 (-0.1%) |
-| 2026-11-30 | S1_Master_Breakout_VCP | **BAJAJHLDNG.NS** | 12558.0 | 12167.0 | 11759.96 | 14553.1 | -391 (-3.1%) |
-| 2026-11-30 | S1_Master_Breakout_VCP | **VADILALIND.NS** | 7457.0 | 7826.0 | 7015.09 | 8561.78 | +738 (+5.0%) |
-| 2026-11-30 | S1_Master_Breakout_VCP | **PARAS.NS** | 1399.9 | 1427.5 | 1288.89 | 1677.43 | +386 (+2.0%) |
-| 2026-11-30 | S1_Master_Breakout_VCP | **DYNAMATECH.NS** | 14759.0 | 14458.0 | 13628.94 | 17584.14 | -301 (-2.0%) |
-| 2026-11-30 | S1_Master_Breakout_VCP | **GRASIM.NS** | 3239.0 | 3115.3 | 3088.3 | 3615.75 | -742 (-3.8%) |
-| 2026-11-30 | S1_Master_Breakout_VCP | **PETRONET.NS** | 335.0 | 328.9 | 319.93 | 372.69 | -360 (-1.8%) |
-| 2026-11-30 | S1_Master_Breakout_VCP | **MANKIND.NS** | 2730.0 | 2709.4 | 2604.02 | 3044.96 | -144 (-0.8%) |
-| 2026-11-30 | S1_Master_Breakout_VCP | **SUNPHARMA.NS** | 1970.0 | 1890.8 | 1881.35 | 2191.62 | -792 (-4.0%) |
-| 2026-11-30 | S1_Master_Breakout_VCP | **KAPSTON.NS** | 555.6 | 580.2 | 520.67 | 642.92 | +861 (+4.4%) |
-| 2026-11-30 | S1_Master_Breakout_VCP | **FEDERALBNK.NS** | 377.6 | 357.35 | 358.07 | 426.42 | -1053 (-5.4%) |
-| 2026-11-30 | S1_Master_Breakout_VCP | **THELEELA.NS** | 709.85 | 723.2 | 661.03 | 831.9 | +374 (+1.9%) |
-| 2026-11-30 | S1_Master_Breakout_VCP | **MOTHERSON.NS** | 172.93 | 165.37 | 161.19 | 202.29 | -869 (-4.4%) |
-| 2026-11-30 | S1_Master_Breakout_VCP | **SYRMA.NS** | 1610.9 | 1586.7 | 1474.42 | 1952.1 | -290 (-1.5%) |
-| 2026-11-30 | S1_Master_Breakout_VCP | **GLAND.NS** | 3468.8 | 3454.8 | 3273.97 | 3955.87 | -70 (-0.4%) |
-| 2026-11-30 | S2_MACD_200EMA_Bounce | **ADOR.NS** | 1415.8 | 1452.2 | 1303.59 | 1640.22 | +510 (+2.6%) |
-| 2026-11-30 | S3_Channel_Support_Swing | **NILKAMAL.NS** | 1965.9 | 2034.9 | 1805.24 | 2257.2 | +690 (+3.5%) |
-| 2026-11-30 | S4_20EMA_Momentum_Pullback | **COFORGE.NS** | 2099.9 | 2051.1 | 1946.02 | 2438.43 | -439 (-2.3%) |
-| 2026-11-30 | S4_20EMA_Momentum_Pullback | **NRBBEARING.NS** | 473.4 | 473.05 | 436.34 | 554.94 | -15 (-0.1%) |
-| 2026-11-30 | S4_20EMA_Momentum_Pullback | **VADILALIND.NS** | 7457.0 | 7826.0 | 6949.8 | 8572.84 | +738 (+5.0%) |
-| 2026-11-30 | S4_20EMA_Momentum_Pullback | **NYKAA.NS** | 361.95 | 358.0 | 344.45 | 400.45 | -217 (-1.1%) |
-| 2026-11-30 | S4_20EMA_Momentum_Pullback | **JSWSTEEL.NS** | 1332.4 | 1317.3 | 1272.44 | 1464.31 | -226 (-1.1%) |
-| 2026-11-30 | S4_20EMA_Momentum_Pullback | **NRL.NS** | 183.23 | 180.0 | 167.37 | 218.11 | -352 (-1.8%) |
-| 2026-11-30 | S4_20EMA_Momentum_Pullback | **GAIL.NS** | 190.63 | 188.6 | 182.05 | 209.5 | -211 (-1.1%) |
-| 2026-11-30 | S4_20EMA_Momentum_Pullback | **GROWW.NS** | 224.44 | 225.75 | 210.91 | 254.2 | +117 (+0.6%) |
-| 2026-11-30 | S4_20EMA_Momentum_Pullback | **GRASIM.NS** | 3239.0 | 3115.3 | 3086.82 | 3573.8 | -742 (-3.8%) |
-| 2026-11-30 | S4_20EMA_Momentum_Pullback | **ZIMLAB.NS** | 154.3 | 154.1 | 139.64 | 186.55 | -26 (-0.1%) |
-| 2026-11-30 | S4_20EMA_Momentum_Pullback | **SUNPHARMA.NS** | 1970.0 | 1890.8 | 1872.88 | 2183.66 | -792 (-4.0%) |
-| 2026-11-30 | S4_20EMA_Momentum_Pullback | **ABCAPITAL.NS** | 427.15 | 414.9 | 405.68 | 474.39 | -564 (-2.9%) |
-| 2026-11-30 | S4_20EMA_Momentum_Pullback | **KAPSTON.NS** | 555.6 | 580.2 | 524.17 | 624.76 | +861 (+4.4%) |
-| 2026-11-30 | S4_20EMA_Momentum_Pullback | **JASH.NS** | 531.5 | 520.65 | 488.8 | 625.44 | -401 (-2.0%) |
-| 2026-11-30 | S4_20EMA_Momentum_Pullback | **MOTHERSON.NS** | 172.93 | 165.37 | 160.41 | 200.47 | -869 (-4.4%) |
-| 2026-11-30 | S4_20EMA_Momentum_Pullback | **SYRMA.NS** | 1610.9 | 1586.7 | 1488.07 | 1881.13 | -290 (-1.5%) |
-| 2026-11-30 | S4_20EMA_Momentum_Pullback | **MACPOWER.NS** | 2251.2 | 2484.6 | 2037.34 | 2721.7 | +1867 (+10.4%) |
-| 2026-11-30 | S4_20EMA_Momentum_Pullback | **SIEMENS.NS** | 3730.0 | 3667.0 | 3523.56 | 4184.17 | -315 (-1.7%) |
-| 2026-11-30 | S4_20EMA_Momentum_Pullback | **AUROPHARMA.NS** | 1858.0 | 1827.9 | 1774.08 | 2042.62 | -301 (-1.6%) |
-| 2026-11-30 | S4_20EMA_Momentum_Pullback | **PAYTM.NS** | 1838.7 | 1741.6 | 1711.09 | 2119.43 | -971 (-5.3%) |
-| 2026-11-30 | S4_20EMA_Momentum_Pullback | **INDIGO.NS** | 5644.1 | 5452.0 | 5384.87 | 6214.41 | -576 (-3.4%) |
-| 2026-11-30 | S4_20EMA_Momentum_Pullback | **YUKEN.NS** | 1086.2 | 1075.0 | 983.01 | 1313.22 | -202 (-1.0%) |
-| 2026-11-30 | S4_20EMA_Momentum_Pullback | **QPOWER.NS** | 1581.6 | 1638.5 | 1434.37 | 1905.52 | +683 (+3.6%) |
-| 2026-11-30 | S4_20EMA_Momentum_Pullback | **SONACOMS.NS** | 918.9 | 935.75 | 870.8 | 1024.73 | +354 (+1.8%) |
-| 2026-11-30 | S4_20EMA_Momentum_Pullback | **WEWORK.NS** | 708.0 | 710.1 | 666.33 | 799.67 | +59 (+0.3%) |
-| 2026-11-30 | S4_20EMA_Momentum_Pullback | **GRAPHITE.NS** | 807.6 | 829.65 | 762.07 | 907.76 | +529 (+2.7%) |
-| 2026-12-01 | S1_Master_Breakout_VCP | **ZENTEC.NS** | 1909.3 | 1930.0 | 1786.02 | 2217.5 | +207 (+1.1%) |
-| 2026-12-01 | S1_Master_Breakout_VCP | **SHYAMMETL.NS** | 1390.2 | 1362.2 | 1295.21 | 1627.68 | -392 (-2.0%) |
-| 2026-12-01 | S1_Master_Breakout_VCP | **SCHNEIDER.NS** | 1136.6 | 1104.4 | 1046.06 | 1362.96 | -547 (-2.8%) |
-| 2026-12-01 | S2_MACD_200EMA_Bounce | **SHRIPISTON.NS** | 4361.1 | 4307.9 | 3946.8 | 5189.71 | -213 (-1.2%) |
-| 2026-12-01 | S2_MACD_200EMA_Bounce | **KPIL.NS** | 1338.6 | 1329.4 | 1272.17 | 1471.46 | -129 (-0.7%) |
-| 2026-12-01 | S2_MACD_200EMA_Bounce | **TNPETRO.NS** | 112.5 | 114.76 | 104.13 | 129.23 | +400 (+2.0%) |
-| 2026-12-01 | S2_MACD_200EMA_Bounce | **CASTROLIND.NS** | 191.56 | 189.59 | 182.57 | 209.54 | -205 (-1.0%) |
-| 2026-12-01 | S4_20EMA_Momentum_Pullback | **RGL.NS** | 150.94 | 150.5 | 136.6 | 182.49 | -58 (-0.3%) |
-| 2026-12-01 | S4_20EMA_Momentum_Pullback | **VMART.NS** | 788.5 | 809.2 | 741.57 | 891.75 | +518 (+2.6%) |
-| 2026-12-01 | S4_20EMA_Momentum_Pullback | **MMP.NS** | 478.95 | 466.45 | 433.45 | 579.05 | -512 (-2.6%) |
-| 2026-12-01 | S4_20EMA_Momentum_Pullback | **SCHNEIDER.NS** | 1136.6 | 1104.4 | 1055.11 | 1315.87 | -547 (-2.8%) |
-| 2026-12-01 | S4_20EMA_Momentum_Pullback | **ADOR.NS** | 1468.7 | 1452.2 | 1377.37 | 1669.62 | -214 (-1.1%) |
-| 2026-12-01 | S4_20EMA_Momentum_Pullback | **BBOX.NS** | 935.25 | 924.2 | 859.62 | 1101.63 | -232 (-1.2%) |
-| 2026-12-01 | S4_20EMA_Momentum_Pullback | **AVADHSUGAR.NS** | 911.9 | 925.0 | 830.53 | 1090.92 | +275 (+1.4%) |
-| 2026-12-01 | S4_20EMA_Momentum_Pullback | **KOPRAN.NS** | 285.95 | 285.55 | 258.78 | 345.71 | -28 (-0.1%) |
-| 2026-12-01 | S4_20EMA_Momentum_Pullback | **GESHIP.NS** | 1627.3 | 1663.0 | 1535.49 | 1829.28 | +428 (+2.2%) |
-| 2026-12-01 | S4_20EMA_Momentum_Pullback | **LOTUSDEV.NS** | 229.94 | 230.9 | 210.57 | 272.55 | +83 (+0.4%) |
-| 2026-12-01 | S4_20EMA_Momentum_Pullback | **AZAD.NS** | 2562.2 | 2525.6 | 2369.28 | 2986.63 | -256 (-1.4%) |
+| 2026-11-30 | S1_Master_Breakout_VCP | **NRBBEARING.NS** | 473.4 | 470.85 | 432.22 | 576.35 | -107 (-0.5%) |
+| 2026-11-30 | S1_Master_Breakout_VCP | **BAJAJHLDNG.NS** | 12558.0 | 12304.0 | 11759.96 | 14553.1 | -254 (-2.0%) |
+| 2026-11-30 | S1_Master_Breakout_VCP | **VADILALIND.NS** | 7457.0 | 7849.0 | 7015.09 | 8561.78 | +784 (+5.3%) |
+| 2026-11-30 | S1_Master_Breakout_VCP | **PARAS.NS** | 1399.9 | 1426.7 | 1288.89 | 1677.43 | +375 (+1.9%) |
+| 2026-11-30 | S1_Master_Breakout_VCP | **DYNAMATECH.NS** | 14759.0 | 14780.0 | 13628.94 | 17584.14 | +21 (+0.1%) |
+| 2026-11-30 | S1_Master_Breakout_VCP | **GRASIM.NS** | 3239.0 | 3112.0 | 3088.3 | 3615.75 | -762 (-3.9%) |
+| 2026-11-30 | S1_Master_Breakout_VCP | **PETRONET.NS** | 335.0 | 331.4 | 319.93 | 372.69 | -212 (-1.1%) |
+| 2026-11-30 | S1_Master_Breakout_VCP | **MANKIND.NS** | 2730.0 | 2723.1 | 2604.02 | 3044.96 | -48 (-0.2%) |
+| 2026-11-30 | S1_Master_Breakout_VCP | **SUNPHARMA.NS** | 1970.0 | 1895.5 | 1881.35 | 2191.62 | -745 (-3.8%) |
+| 2026-11-30 | S1_Master_Breakout_VCP | **KAPSTON.NS** | 555.6 | 584.2 | 520.67 | 642.92 | +1001 (+5.2%) |
+| 2026-11-30 | S1_Master_Breakout_VCP | **THELEELA.NS** | 709.85 | 717.45 | 661.03 | 831.9 | +213 (+1.1%) |
+| 2026-11-30 | S1_Master_Breakout_VCP | **MOTHERSON.NS** | 172.93 | 167.5 | 161.19 | 202.29 | -624 (-3.1%) |
+| 2026-11-30 | S1_Master_Breakout_VCP | **SYRMA.NS** | 1610.9 | 1594.0 | 1474.42 | 1952.1 | -203 (-1.1%) |
+| 2026-11-30 | S1_Master_Breakout_VCP | **GLAND.NS** | 3468.8 | 3443.1 | 3273.97 | 3955.87 | -128 (-0.7%) |
+| 2026-11-30 | S2_MACD_200EMA_Bounce | **ADOR.NS** | 1415.8 | 1436.6 | 1303.59 | 1640.22 | +291 (+1.5%) |
+| 2026-11-30 | S3_Channel_Support_Swing | **NILKAMAL.NS** | 1965.9 | 2018.4 | 1805.24 | 2257.2 | +525 (+2.7%) |
+| 2026-11-30 | S4_20EMA_Momentum_Pullback | **COFORGE.NS** | 2099.9 | 2063.0 | 1946.02 | 2438.43 | -332 (-1.8%) |
+| 2026-11-30 | S4_20EMA_Momentum_Pullback | **NRBBEARING.NS** | 473.4 | 470.85 | 436.34 | 554.94 | -107 (-0.5%) |
+| 2026-11-30 | S4_20EMA_Momentum_Pullback | **VADILALIND.NS** | 7457.0 | 7849.0 | 6949.8 | 8572.84 | +784 (+5.3%) |
+| 2026-11-30 | S4_20EMA_Momentum_Pullback | **NYKAA.NS** | 361.95 | 360.4 | 344.45 | 400.45 | -85 (-0.4%) |
+| 2026-11-30 | S4_20EMA_Momentum_Pullback | **JSWSTEEL.NS** | 1332.4 | 1322.5 | 1272.44 | 1464.31 | -148 (-0.7%) |
+| 2026-11-30 | S4_20EMA_Momentum_Pullback | **NRL.NS** | 183.23 | 177.61 | 167.37 | 218.11 | -613 (-3.1%) |
+| 2026-11-30 | S4_20EMA_Momentum_Pullback | **GAIL.NS** | 190.63 | 189.44 | 182.05 | 209.5 | -124 (-0.6%) |
+| 2026-11-30 | S4_20EMA_Momentum_Pullback | **GROWW.NS** | 224.44 | 226.12 | 210.91 | 254.2 | +150 (+0.8%) |
+| 2026-11-30 | S4_20EMA_Momentum_Pullback | **GRASIM.NS** | 3239.0 | 3112.0 | 3086.82 | 3573.8 | -762 (-3.9%) |
+| 2026-11-30 | S4_20EMA_Momentum_Pullback | **ZIMLAB.NS** | 154.3 | 154.93 | 139.64 | 186.55 | +81 (+0.4%) |
+| 2026-11-30 | S4_20EMA_Momentum_Pullback | **SUNPHARMA.NS** | 1970.0 | 1895.5 | 1872.88 | 2183.66 | -745 (-3.8%) |
+| 2026-11-30 | S4_20EMA_Momentum_Pullback | **ABCAPITAL.NS** | 427.15 | 412.7 | 405.68 | 474.39 | -665 (-3.4%) |
+| 2026-11-30 | S4_20EMA_Momentum_Pullback | **KAPSTON.NS** | 555.6 | 584.2 | 524.17 | 624.76 | +1001 (+5.2%) |
+| 2026-11-30 | S4_20EMA_Momentum_Pullback | **JASH.NS** | 531.5 | 520.6 | 488.8 | 625.44 | -403 (-2.0%) |
+| 2026-11-30 | S4_20EMA_Momentum_Pullback | **MOTHERSON.NS** | 172.93 | 167.5 | 160.41 | 200.47 | -624 (-3.1%) |
+| 2026-11-30 | S4_20EMA_Momentum_Pullback | **SYRMA.NS** | 1610.9 | 1594.0 | 1488.07 | 1881.13 | -203 (-1.1%) |
+| 2026-11-30 | S4_20EMA_Momentum_Pullback | **MACPOWER.NS** | 2251.2 | 2555.8 | 2037.34 | 2721.7 | +2437 (+13.5%) |
+| 2026-11-30 | S4_20EMA_Momentum_Pullback | **SIEMENS.NS** | 3730.0 | 3749.5 | 3523.56 | 4184.17 | +98 (+0.5%) |
+| 2026-11-30 | S4_20EMA_Momentum_Pullback | **AUROPHARMA.NS** | 1858.0 | 1830.0 | 1774.08 | 2042.62 | -280 (-1.5%) |
+| 2026-11-30 | S4_20EMA_Momentum_Pullback | **PAYTM.NS** | 1838.7 | 1747.0 | 1711.09 | 2119.43 | -917 (-5.0%) |
+| 2026-11-30 | S4_20EMA_Momentum_Pullback | **INDIGO.NS** | 5644.1 | 5470.0 | 5384.87 | 6214.41 | -522 (-3.1%) |
+| 2026-11-30 | S4_20EMA_Momentum_Pullback | **YUKEN.NS** | 1086.2 | 1087.9 | 983.01 | 1313.22 | +31 (+0.2%) |
+| 2026-11-30 | S4_20EMA_Momentum_Pullback | **QPOWER.NS** | 1581.6 | 1642.7 | 1434.37 | 1905.52 | +733 (+3.9%) |
+| 2026-11-30 | S4_20EMA_Momentum_Pullback | **SONACOMS.NS** | 918.9 | 939.15 | 870.8 | 1024.73 | +425 (+2.2%) |
+| 2026-11-30 | S4_20EMA_Momentum_Pullback | **WEWORK.NS** | 708.0 | 709.85 | 666.33 | 799.67 | +52 (+0.3%) |
+| 2026-11-30 | S4_20EMA_Momentum_Pullback | **GRAPHITE.NS** | 807.6 | 820.0 | 762.07 | 907.76 | +298 (+1.5%) |
+| 2026-12-01 | S1_Master_Breakout_VCP | **ZENTEC.NS** | 1909.3 | 1935.3 | 1786.02 | 2217.5 | +260 (+1.4%) |
+| 2026-12-01 | S1_Master_Breakout_VCP | **SHYAMMETL.NS** | 1390.2 | 1360.4 | 1295.21 | 1627.68 | -417 (-2.1%) |
+| 2026-12-01 | S1_Master_Breakout_VCP | **SCHNEIDER.NS** | 1136.6 | 1113.3 | 1046.06 | 1362.96 | -396 (-2.0%) |
+| 2026-12-01 | S2_MACD_200EMA_Bounce | **SHRIPISTON.NS** | 4361.1 | 4298.2 | 3946.8 | 5189.71 | -252 (-1.4%) |
+| 2026-12-01 | S2_MACD_200EMA_Bounce | **KPIL.NS** | 1338.6 | 1321.8 | 1272.17 | 1471.46 | -235 (-1.3%) |
+| 2026-12-01 | S2_MACD_200EMA_Bounce | **TNPETRO.NS** | 112.5 | 115.27 | 104.13 | 129.23 | +490 (+2.5%) |
+| 2026-12-01 | S2_MACD_200EMA_Bounce | **CASTROLIND.NS** | 191.56 | 189.21 | 182.57 | 209.54 | -244 (-1.2%) |
+| 2026-12-01 | S4_20EMA_Momentum_Pullback | **RGL.NS** | 150.94 | 149.93 | 136.6 | 182.49 | -133 (-0.7%) |
+| 2026-12-01 | S4_20EMA_Momentum_Pullback | **VMART.NS** | 788.5 | 816.1 | 741.57 | 891.75 | +690 (+3.5%) |
+| 2026-12-01 | S4_20EMA_Momentum_Pullback | **MMP.NS** | 478.95 | 460.5 | 433.45 | 579.05 | -756 (-3.9%) |
+| 2026-12-01 | S4_20EMA_Momentum_Pullback | **SCHNEIDER.NS** | 1136.6 | 1113.3 | 1055.11 | 1315.87 | -396 (-2.0%) |
+| 2026-12-01 | S4_20EMA_Momentum_Pullback | **ADOR.NS** | 1468.7 | 1436.6 | 1377.37 | 1669.62 | -417 (-2.2%) |
+| 2026-12-01 | S4_20EMA_Momentum_Pullback | **BBOX.NS** | 935.25 | 920.15 | 859.62 | 1101.63 | -317 (-1.6%) |
+| 2026-12-01 | S4_20EMA_Momentum_Pullback | **AVADHSUGAR.NS** | 911.9 | 936.75 | 830.53 | 1090.92 | +522 (+2.7%) |
+| 2026-12-01 | S4_20EMA_Momentum_Pullback | **KOPRAN.NS** | 285.95 | 297.8 | 258.78 | 345.71 | +818 (+4.1%) |
+| 2026-12-01 | S4_20EMA_Momentum_Pullback | **GESHIP.NS** | 1627.3 | 1662.2 | 1535.49 | 1829.28 | +419 (+2.1%) |
+| 2026-12-01 | S4_20EMA_Momentum_Pullback | **LOTUSDEV.NS** | 229.94 | 228.93 | 210.57 | 272.55 | -87 (-0.4%) |
+| 2026-12-01 | S4_20EMA_Momentum_Pullback | **AZAD.NS** | 2562.2 | 2560.9 | 2369.28 | 2986.63 | -9 (-0.1%) |
+| 2026-12-02 | S1_Master_Breakout_VCP | **TRENT.NS** | 3450.0 | 3450.0 | 3275.75 | 3885.62 | +0 (+0.0%) |
+| 2026-12-02 | S1_Master_Breakout_VCP | **VMART.NS** | 816.1 | 816.1 | 761.76 | 951.96 | +0 (+0.0%) |
+| 2026-12-02 | S1_Master_Breakout_VCP | **MARINE.NS** | 452.6 | 452.6 | 409.6 | 560.09 | +0 (+0.0%) |
+| 2026-12-02 | S2_MACD_200EMA_Bounce | **SUNDRMFAST.NS** | 1021.7 | 1021.7 | 964.7 | 1135.7 | +0 (+0.0%) |
+| 2026-12-02 | S2_MACD_200EMA_Bounce | **VALIANTORG.NS** | 339.85 | 339.85 | 307.56 | 404.42 | +0 (+0.0%) |
+| 2026-12-02 | S2_MACD_200EMA_Bounce | **RBA.NS** | 91.07 | 91.07 | 82.42 | 108.37 | +0 (+0.0%) |
+| 2026-12-02 | S4_20EMA_Momentum_Pullback | **JAYKAY.NS** | 197.49 | 197.49 | 178.73 | 238.77 | +0 (+0.0%) |
+| 2026-12-02 | S4_20EMA_Momentum_Pullback | **SALSTEEL.NS** | 90.55 | 90.55 | 82.08 | 109.19 | +0 (+0.0%) |
+| 2026-12-02 | S4_20EMA_Momentum_Pullback | **CUB.NS** | 236.7 | 236.7 | 219.54 | 274.45 | +0 (+0.0%) |
+| 2026-12-02 | S4_20EMA_Momentum_Pullback | **PATELRMART.NS** | 236.8 | 236.8 | 221.34 | 270.8 | +0 (+0.0%) |
+| 2026-12-02 | S4_20EMA_Momentum_Pullback | **MARINE.NS** | 452.6 | 452.6 | 409.6 | 547.19 | +0 (+0.0%) |
+| 2026-12-02 | S4_20EMA_Momentum_Pullback | **ASTERDM.NS** | 740.45 | 740.45 | 695.24 | 839.91 | +0 (+0.0%) |
 
 ### Mode 1 Closed Trades (Latest 30)
 
 | Buy Date | Sell Date | Strategy | Stock | Buy | Sell | Reason | Net P&L |
 | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :---: |
+| 2026-11-30 | 2026-12-02 | S1_Master_Breakout_VCP | **FEDERALBNK.NS** | 377.6 | 357.0 | SL_HIT_CLOSE | -1071 (-5.5%) |
 | 2026-11-30 | 2026-12-01 | S4_20EMA_Momentum_Pullback | **TVSMOTOR.NS** | 4613.9 | 4371.0 | SL_HIT_CLOSE | -972 (-5.3%) |
