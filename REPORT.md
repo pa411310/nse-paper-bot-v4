@@ -1,8 +1,8 @@
 # Dual-Mode All-NSE Paper Trading Report (v4.1 Pro - EOD Precision)
-**Last Updated (IST):** 2026-12-02 17:27 IST | **Stocks Scanned:** 2067 NSE Equities
+**Last Updated (IST):** 2026-12-02 17:46 IST | **Stocks Scanned:** 2067 NSE Equities
 **Run Mode:** `EOD EXECUTION (Confirmed Candle Buys + Closing-Basis SL Active)`
 **Market Regime (Nifty 50 EMA + 18M ROC):** `BOTTOM ZONE AGGRESSIVE (100% Size | 18M ROC: 0.6%)`
-**Signal Funnel:** Raw (S1: 4 | S2: 3 | S3: 0 | S4: 7) -> Master Clean: 8 -> Fundamental Passed: 0 -> Master Bought: 0
+**Signal Funnel:** Raw (S1: 4 | S2: 3 | S3: 0 | S4: 7) -> Master Clean: 8 -> Fundamental Passed: 5 -> Master Bought: 5
 
 ---
 ## MODE 1: Individual 4 Strategies (Unlimited Slots - Rs. 20,000/Trade)
@@ -19,7 +19,7 @@
 ## MODE 2: Master Smart Bot v4.1 (Strict Fundamentals + Wider Confluence SL)
 | Portfolio | Total | Open | Closed | Win Rate | Deployed (Rs.) | Realized (Rs.) | Unrealized (Rs.) | Overall ROI | Mature ROI (Ex-Today) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **MASTER SMART BOT (v4.1)** | 34 | 33 | 1 | 0.0% (0W/1L) | 1,662,523 | -2,719 | -1,148 | -0.23% | **-0.26%** |
+| **MASTER SMART BOT (v4.1)** | 39 | 38 | 1 | 0.0% (0W/1L) | 1,908,960 | -2,719 | -1,148 | -0.20% | **-0.26%** |
 
 **Mode 2 Quality Check:** Net P&L: Rs. -3,867 | Mature Capital: Rs. 1,513,573 | Avg Win: +0.0% vs Avg Loss: -5.5%
 
@@ -60,6 +60,11 @@
 | 2026-12-02 | S2_MACD_200EMA_Bounce | **SUNDRMFAST.NS** | MC:21468Cr,PE:34,DE:0.19,Inst:29% | 1021.7 | 1021.7 | 964.7 | 1135.7 | +0 (+0.0%) |
 | 2026-12-02 | S4_20EMA_Momentum_Pullback | **JAYKAY.NS** | MC:2979Cr,PE:14,DE:0.06 | 197.49 | 197.49 | 178.73 | 238.77 | +0 (+0.0%) |
 | 2026-12-02 | S4_20EMA_Momentum_Pullback | **CUB.NS** | MC:23451Cr,PE:15,Inst:57% | 236.7 | 236.7 | 219.54 | 274.45 | -0 (-0.0%) |
+| 2026-12-02 | CONFLUENCE:S1+S4 | **MARINE.NS** | MC:6333Cr | 452.6 | 452.6 | 409.6 | 560.09 | +0 (+0.0%) |
+| 2026-12-02 | S1_Master_Breakout_VCP | **TRENT.NS** | MC:183965Cr | 3450.0 | 3450.0 | 3275.75 | 3885.62 | +0 (+0.0%) |
+| 2026-12-02 | S4_20EMA_Momentum_Pullback | **ASTERDM.NS** | MC:64469Cr | 740.45 | 740.45 | 695.24 | 839.91 | +0 (+0.0%) |
+| 2026-12-02 | S4_20EMA_Momentum_Pullback | **SIEMENS.NS** | MC:133527Cr | 3749.5 | 3749.5 | 3546.22 | 4196.72 | +0 (+0.0%) |
+| 2026-12-02 | S2_MACD_200EMA_Bounce | **RBA.NS** | MC:6486Cr | 91.07 | 91.07 | 82.42 | 108.37 | +0 (+0.0%) |
 
 ### Mode 2 Closed Trades (Latest 30)
 
