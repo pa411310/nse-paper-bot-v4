@@ -1,8 +1,8 @@
 # Dual-Mode All-NSE Paper Trading Report (v4.1 Pro - EOD Precision)
-**Last Updated (IST):** 2026-12-02 15:32 IST | **Stocks Scanned:** 2067 NSE Equities
+**Last Updated (IST):** 2026-12-02 17:27 IST | **Stocks Scanned:** 2067 NSE Equities
 **Run Mode:** `EOD EXECUTION (Confirmed Candle Buys + Closing-Basis SL Active)`
 **Market Regime (Nifty 50 EMA + 18M ROC):** `BOTTOM ZONE AGGRESSIVE (100% Size | 18M ROC: 0.6%)`
-**Signal Funnel:** Raw (S1: 4 | S2: 3 | S3: 0 | S4: 7) -> Master Clean: 11 -> Fundamental Passed: 3 -> Master Bought: 3
+**Signal Funnel:** Raw (S1: 4 | S2: 3 | S3: 0 | S4: 7) -> Master Clean: 8 -> Fundamental Passed: 0 -> Master Bought: 0
 
 ---
 ## MODE 1: Individual 4 Strategies (Unlimited Slots - Rs. 20,000/Trade)
@@ -59,7 +59,7 @@
 | 2026-12-01 | S2_MACD_200EMA_Bounce | **CASTROLIND.NS** | MC:18947Cr | 191.56 | 189.21 | 182.57 | 209.54 | -613 (-1.2%) |
 | 2026-12-02 | S2_MACD_200EMA_Bounce | **SUNDRMFAST.NS** | MC:21468Cr,PE:34,DE:0.19,Inst:29% | 1021.7 | 1021.7 | 964.7 | 1135.7 | +0 (+0.0%) |
 | 2026-12-02 | S4_20EMA_Momentum_Pullback | **JAYKAY.NS** | MC:2979Cr,PE:14,DE:0.06 | 197.49 | 197.49 | 178.73 | 238.77 | +0 (+0.0%) |
-| 2026-12-02 | S4_20EMA_Momentum_Pullback | **CUB.NS** | MC:23451Cr,PE:15,Inst:57% | 236.7 | 236.7 | 219.54 | 274.45 | +0 (+0.0%) |
+| 2026-12-02 | S4_20EMA_Momentum_Pullback | **CUB.NS** | MC:23451Cr,PE:15,Inst:57% | 236.7 | 236.7 | 219.54 | 274.45 | -0 (-0.0%) |
 
 ### Mode 2 Closed Trades (Latest 30)
 
@@ -132,14 +132,14 @@
 | 2026-12-01 | S4_20EMA_Momentum_Pullback | **LOTUSDEV.NS** | 229.94 | 228.93 | 210.57 | 272.55 | -87 (-0.4%) |
 | 2026-12-01 | S4_20EMA_Momentum_Pullback | **AZAD.NS** | 2562.2 | 2560.9 | 2369.28 | 2986.63 | -9 (-0.1%) |
 | 2026-12-02 | S1_Master_Breakout_VCP | **TRENT.NS** | 3450.0 | 3450.0 | 3275.75 | 3885.62 | +0 (+0.0%) |
-| 2026-12-02 | S1_Master_Breakout_VCP | **VMART.NS** | 816.1 | 816.1 | 761.76 | 951.96 | +0 (+0.0%) |
+| 2026-12-02 | S1_Master_Breakout_VCP | **VMART.NS** | 816.1 | 816.1 | 761.76 | 951.96 | -0 (-0.0%) |
 | 2026-12-02 | S1_Master_Breakout_VCP | **MARINE.NS** | 452.6 | 452.6 | 409.6 | 560.09 | +0 (+0.0%) |
 | 2026-12-02 | S2_MACD_200EMA_Bounce | **SUNDRMFAST.NS** | 1021.7 | 1021.7 | 964.7 | 1135.7 | +0 (+0.0%) |
 | 2026-12-02 | S2_MACD_200EMA_Bounce | **VALIANTORG.NS** | 339.85 | 339.85 | 307.56 | 404.42 | +0 (+0.0%) |
-| 2026-12-02 | S2_MACD_200EMA_Bounce | **RBA.NS** | 91.07 | 91.07 | 82.42 | 108.37 | +0 (+0.0%) |
+| 2026-12-02 | S2_MACD_200EMA_Bounce | **RBA.NS** | 91.07 | 91.07 | 82.42 | 108.37 | -0 (-0.0%) |
 | 2026-12-02 | S4_20EMA_Momentum_Pullback | **JAYKAY.NS** | 197.49 | 197.49 | 178.73 | 238.77 | +0 (+0.0%) |
 | 2026-12-02 | S4_20EMA_Momentum_Pullback | **SALSTEEL.NS** | 90.55 | 90.55 | 82.08 | 109.19 | +0 (+0.0%) |
-| 2026-12-02 | S4_20EMA_Momentum_Pullback | **CUB.NS** | 236.7 | 236.7 | 219.54 | 274.45 | +0 (+0.0%) |
+| 2026-12-02 | S4_20EMA_Momentum_Pullback | **CUB.NS** | 236.7 | 236.7 | 219.54 | 274.45 | -0 (-0.0%) |
 | 2026-12-02 | S4_20EMA_Momentum_Pullback | **PATELRMART.NS** | 236.8 | 236.8 | 221.34 | 270.8 | +0 (+0.0%) |
 | 2026-12-02 | S4_20EMA_Momentum_Pullback | **MARINE.NS** | 452.6 | 452.6 | 409.6 | 547.19 | +0 (+0.0%) |
 | 2026-12-02 | S4_20EMA_Momentum_Pullback | **ASTERDM.NS** | 740.45 | 740.45 | 695.24 | 839.91 | +0 (+0.0%) |
