@@ -1,8 +1,8 @@
 # Dual-Mode All-NSE Paper Trading Report (v4.1 Pro - EOD Precision)
-**Last Updated (IST):** 2026-12-04 16:10 IST | **Stocks Scanned:** 2067 NSE Equities
+**Last Updated (IST):** 2026-12-04 16:36 IST | **Stocks Scanned:** 2067 NSE Equities
 **Run Mode:** `EOD EXECUTION (Confirmed Candle Buys + Closing-Basis SL Active)`
 **Market Regime (Nifty 50 EMA + 18M ROC):** `BOTTOM ZONE AGGRESSIVE (100% Size | 18M ROC: 0.7%)`
-**Signal Funnel:** Raw (S1: 9 | S2: 1 | S3: 2 | S4: 13) -> Master Clean: 18 -> Fundamental Passed: 11 -> Master Bought: 11
+**Signal Funnel:** Raw (S1: 9 | S2: 1 | S3: 2 | S4: 13) -> Master Clean: 7 -> Fundamental Passed: 0 -> Master Bought: 0
 
 ---
 ## MODE 1: Individual 4 Strategies (Unlimited Slots - Rs. 20,000/Trade)
@@ -74,8 +74,8 @@
 | 2026-12-03 | S3_Channel_Support_Swing | **KROSS.NS** | MC:1819Cr,PE:26,DE:0.23 | 275.65 | 283.6 | 251.51 | 312.84 | +1439 (+2.9%) |
 | 2026-12-03 | S4_20EMA_Momentum_Pullback | **DALMIASUG.NS** | MC:4099Cr,PE:17,DE:0.17 | 506.55 | 524.15 | 461.85 | 604.88 | +1725 (+3.5%) |
 | 2026-12-04 | CONFLUENCE:S1+S4 | **PRECWIRE.NS** | MC:7618Cr,PE:42,ROE:22%,DE:0.38 | 416.75 | 416.75 | 377.16 | 513.59 | +0 (+0.0%) |
-| 2026-12-04 | S4_20EMA_Momentum_Pullback | **TCPLPACK.NS** | MC:4120Cr,PE:31,ROE:18%,Inst:13% | 4537.3 | 4537.3 | 4113.45 | 5469.77 | +0 (+0.0%) |
-| 2026-12-04 | CONFLUENCE:S1+S4 | **RBLBANK.NS** | MC:63512Cr,PE:30,Inst:21% | 408.9 | 408.9 | 380.46 | 471.47 | +0 (+0.0%) |
+| 2026-12-04 | S4_20EMA_Momentum_Pullback | **TCPLPACK.NS** | MC:4120Cr,PE:31,ROE:18%,Inst:13% | 4537.3 | 4537.3 | 4113.45 | 5469.77 | -0 (-0.0%) |
+| 2026-12-04 | CONFLUENCE:S1+S4 | **RBLBANK.NS** | MC:63512Cr,PE:30,Inst:21% | 408.9 | 408.9 | 380.46 | 471.47 | -0 (-0.0%) |
 | 2026-12-04 | CONFLUENCE:S1+S4 | **STARHEALTH.NS** | MC:34656Cr,PE:32,DE:0.72,Inst:25% | 589.0 | 589.0 | 552.45 | 680.37 | +0 (+0.0%) |
 | 2026-12-04 | S1_Master_Breakout_VCP | **CANTABIL.NS** | MC:2316Cr,PE:24,ROE:22% | 276.91 | 276.91 | 258.14 | 323.83 | +0 (+0.0%) |
 | 2026-12-04 | S4_20EMA_Momentum_Pullback | **HCLTECH.NS** | MC:389429Cr,PE:22,ROE:25%,DE:0.08,Inst:28% | 1438.8 | 1438.8 | 1361.6 | 1608.64 | +0 (+0.0%) |
@@ -83,7 +83,7 @@
 | 2026-12-04 | S4_20EMA_Momentum_Pullback | **BANKBARODA.NS** | MC:149452Cr,Inst:21% | 289.0 | 289.0 | 270.17 | 330.42 | +0 (+0.0%) |
 | 2026-12-04 | S2_MACD_200EMA_Bounce | **LLOYDSENGG.NS** | MC:12988Cr,DE:0.15 | 83.47 | 83.47 | 76.29 | 97.82 | +0 (+0.0%) |
 | 2026-12-04 | S4_20EMA_Momentum_Pullback | **SIMPLEXINF.NS** | MC:2461Cr,PE:39 | 301.25 | 301.25 | 278.26 | 351.83 | +0 (+0.0%) |
-| 2026-12-04 | S4_20EMA_Momentum_Pullback | **RAMCOIND.NS** | MC:2804Cr,DE:0.19 | 322.9 | 322.9 | 306.09 | 359.89 | +0 (+0.0%) |
+| 2026-12-04 | S4_20EMA_Momentum_Pullback | **RAMCOIND.NS** | MC:2804Cr,DE:0.19 | 322.9 | 322.9 | 306.09 | 359.89 | -0 (-0.0%) |
 
 ### Mode 2 Closed Trades (Latest 30)
 
@@ -184,19 +184,19 @@
 | 2026-12-03 | S4_20EMA_Momentum_Pullback | **CEIGALL.NS** | 384.1 | 376.65 | 361.67 | 433.46 | -387 (-1.9%) |
 | 2026-12-04 | S1_Master_Breakout_VCP | **PRECWIRE.NS** | 416.75 | 416.75 | 378.02 | 513.59 | +0 (+0.0%) |
 | 2026-12-04 | S1_Master_Breakout_VCP | **CANTABIL.NS** | 276.91 | 276.91 | 258.14 | 323.83 | +0 (+0.0%) |
-| 2026-12-04 | S1_Master_Breakout_VCP | **FLUOROCHEM.NS** | 5180.3 | 5180.3 | 4847.41 | 6012.53 | +0 (+0.0%) |
-| 2026-12-04 | S1_Master_Breakout_VCP | **RBLBANK.NS** | 408.9 | 408.9 | 384.86 | 469.0 | +0 (+0.0%) |
-| 2026-12-04 | S1_Master_Breakout_VCP | **PARAGMILK.NS** | 357.3 | 357.3 | 323.36 | 442.16 | +0 (+0.0%) |
+| 2026-12-04 | S1_Master_Breakout_VCP | **FLUOROCHEM.NS** | 5180.3 | 5180.3 | 4847.41 | 6012.53 | -0 (-0.0%) |
+| 2026-12-04 | S1_Master_Breakout_VCP | **RBLBANK.NS** | 408.9 | 408.9 | 384.86 | 469.0 | -0 (-0.0%) |
+| 2026-12-04 | S1_Master_Breakout_VCP | **PARAGMILK.NS** | 357.3 | 357.3 | 323.36 | 442.16 | -0 (-0.0%) |
 | 2026-12-04 | S1_Master_Breakout_VCP | **STARHEALTH.NS** | 589.0 | 589.0 | 552.45 | 680.37 | +0 (+0.0%) |
 | 2026-12-04 | S1_Master_Breakout_VCP | **RPEL.NS** | 2058.8 | 2058.8 | 1893.08 | 2473.11 | +0 (+0.0%) |
 | 2026-12-04 | S1_Master_Breakout_VCP | **JAYNECOIND.NS** | 94.51 | 94.51 | 88.47 | 109.6 | +0 (+0.0%) |
-| 2026-12-04 | S1_Master_Breakout_VCP | **GROWW.NS** | 241.09 | 241.09 | 225.58 | 279.87 | +0 (+0.0%) |
+| 2026-12-04 | S1_Master_Breakout_VCP | **GROWW.NS** | 241.09 | 241.09 | 225.58 | 279.87 | -0 (-0.0%) |
 | 2026-12-04 | S2_MACD_200EMA_Bounce | **LLOYDSENGG.NS** | 83.47 | 83.47 | 76.29 | 97.82 | +0 (+0.0%) |
 | 2026-12-04 | S3_Channel_Support_Swing | **WESTLIFE.NS** | 619.4 | 619.4 | 569.77 | 716.36 | +0 (+0.0%) |
 | 2026-12-04 | S3_Channel_Support_Swing | **PAYTM.NS** | 1745.0 | 1745.0 | 1622.61 | 1940.4 | +0 (+0.0%) |
-| 2026-12-04 | S4_20EMA_Momentum_Pullback | **TCPLPACK.NS** | 4537.3 | 4537.3 | 4113.45 | 5469.77 | +0 (+0.0%) |
+| 2026-12-04 | S4_20EMA_Momentum_Pullback | **TCPLPACK.NS** | 4537.3 | 4537.3 | 4113.45 | 5469.77 | -0 (-0.0%) |
 | 2026-12-04 | S4_20EMA_Momentum_Pullback | **PRECWIRE.NS** | 416.75 | 416.75 | 377.16 | 503.85 | +0 (+0.0%) |
-| 2026-12-04 | S4_20EMA_Momentum_Pullback | **RBLBANK.NS** | 408.9 | 408.9 | 380.46 | 471.47 | +0 (+0.0%) |
+| 2026-12-04 | S4_20EMA_Momentum_Pullback | **RBLBANK.NS** | 408.9 | 408.9 | 380.46 | 471.47 | -0 (-0.0%) |
 | 2026-12-04 | S4_20EMA_Momentum_Pullback | **DIACABS.NS** | 381.95 | 381.95 | 350.93 | 450.2 | +0 (+0.0%) |
 | 2026-12-04 | S4_20EMA_Momentum_Pullback | **BANKBARODA.NS** | 289.0 | 289.0 | 270.17 | 330.42 | +0 (+0.0%) |
 | 2026-12-04 | S4_20EMA_Momentum_Pullback | **CORONA.NS** | 2364.6 | 2364.6 | 2183.77 | 2762.42 | +0 (+0.0%) |
@@ -204,8 +204,8 @@
 | 2026-12-04 | S4_20EMA_Momentum_Pullback | **HCLTECH.NS** | 1438.8 | 1438.8 | 1361.6 | 1608.64 | +0 (+0.0%) |
 | 2026-12-04 | S4_20EMA_Momentum_Pullback | **OBEROIRLTY.NS** | 1934.0 | 1934.0 | 1831.71 | 2159.05 | +0 (+0.0%) |
 | 2026-12-04 | S4_20EMA_Momentum_Pullback | **SIMPLEXINF.NS** | 301.25 | 301.25 | 278.26 | 351.83 | +0 (+0.0%) |
-| 2026-12-04 | S4_20EMA_Momentum_Pullback | **RAMCOIND.NS** | 322.9 | 322.9 | 306.09 | 359.89 | +0 (+0.0%) |
-| 2026-12-04 | S4_20EMA_Momentum_Pullback | **MAXESTATES.NS** | 605.3 | 605.3 | 565.86 | 692.07 | +0 (+0.0%) |
+| 2026-12-04 | S4_20EMA_Momentum_Pullback | **RAMCOIND.NS** | 322.9 | 322.9 | 306.09 | 359.89 | -0 (-0.0%) |
+| 2026-12-04 | S4_20EMA_Momentum_Pullback | **MAXESTATES.NS** | 605.3 | 605.3 | 565.86 | 692.07 | -0 (-0.0%) |
 
 ### Mode 1 Closed Trades (Latest 30)
 
