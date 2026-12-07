@@ -1,8 +1,8 @@
 # Dual-Mode All-NSE Paper Trading Report (v4.1 Pro - EOD Precision)
-**Last Updated (IST):** 2026-12-07 16:25 IST | **Stocks Scanned:** 2073 NSE Equities
+**Last Updated (IST):** 2026-12-07 16:48 IST | **Stocks Scanned:** 2073 NSE Equities
 **Run Mode:** `EOD EXECUTION (Confirmed Candle Buys + Closing-Basis SL Active)`
 **Market Regime (Nifty 50 EMA + 18M ROC):** `BOTTOM ZONE AGGRESSIVE (100% Size | 18M ROC: 1.6%)`
-**Signal Funnel:** Raw (S1: 10 | S2: 1 | S3: 0 | S4: 11) -> Master Clean: 15 -> Fundamental Passed: 10 -> Master Bought: 10
+**Signal Funnel:** Raw (S1: 10 | S2: 1 | S3: 0 | S4: 11) -> Master Clean: 5 -> Fundamental Passed: 0 -> Master Bought: 0
 
 ---
 ## MODE 1: Individual 4 Strategies (Unlimited Slots - Rs. 20,000/Trade)
@@ -82,8 +82,8 @@
 | 2026-12-04 | S2_MACD_200EMA_Bounce | **LLOYDSENGG.NS** | MC:12988Cr,DE:0.15 | 83.47 | 81.57 | 76.29 | 97.82 | -1138 (-2.3%) |
 | 2026-12-04 | S4_20EMA_Momentum_Pullback | **SIMPLEXINF.NS** | MC:2461Cr,PE:39 | 301.25 | 293.75 | 278.26 | 351.83 | -1238 (-2.5%) |
 | 2026-12-04 | S4_20EMA_Momentum_Pullback | **RAMCOIND.NS** | MC:2804Cr,DE:0.19 | 322.9 | 325.2 | 306.09 | 359.89 | +354 (+0.7%) |
-| 2026-12-07 | CONFLUENCE:S1+S4 | **TECHM.NS** | MC:179808Cr,PE:31,ROE:19%,DE:0.07,Inst:42% | 963.05 | 963.05 | 905.26 | 1107.53 | +0 (+0.0%) |
-| 2026-12-07 | CONFLUENCE:S1+S4 | **MANGLMCEM.NS** | MC:2631Cr,PE:26,Inst:11% | 957.05 | 957.05 | 895.06 | 1112.02 | +0 (+0.0%) |
+| 2026-12-07 | CONFLUENCE:S1+S4 | **TECHM.NS** | MC:179808Cr,PE:31,ROE:19%,DE:0.07,Inst:42% | 963.05 | 963.05 | 905.26 | 1107.53 | -0 (-0.0%) |
+| 2026-12-07 | CONFLUENCE:S1+S4 | **MANGLMCEM.NS** | MC:2631Cr,PE:26,Inst:11% | 957.05 | 957.05 | 895.06 | 1112.02 | -0 (-0.0%) |
 | 2026-12-07 | S1_Master_Breakout_VCP | **PRIVISCL.NS** | MC:15212Cr,PE:41,ROE:26%,DE:0.62 | 3894.5 | 3894.5 | 3670.85 | 4453.62 | +0 (+0.0%) |
 | 2026-12-07 | S4_20EMA_Momentum_Pullback | **MPHASIS.NS** | MC:47373Cr,PE:24,ROE:20%,DE:0.30,Inst:59% | 2480.0 | 2480.0 | 2320.86 | 2830.11 | +0 (+0.0%) |
 | 2026-12-07 | S4_20EMA_Momentum_Pullback | **DRREDDY.NS** | MC:119798Cr,PE:43,DE:0.19,Inst:55% | 1437.0 | 1437.0 | 1372.34 | 1579.26 | +0 (+0.0%) |
@@ -214,23 +214,23 @@
 | 2026-12-04 | S4_20EMA_Momentum_Pullback | **SIMPLEXINF.NS** | 301.25 | 293.75 | 278.26 | 351.83 | -495 (-2.5%) |
 | 2026-12-04 | S4_20EMA_Momentum_Pullback | **RAMCOIND.NS** | 322.9 | 325.2 | 306.09 | 359.89 | +140 (+0.7%) |
 | 2026-12-04 | S4_20EMA_Momentum_Pullback | **MAXESTATES.NS** | 605.3 | 613.0 | 565.86 | 692.07 | +254 (+1.3%) |
-| 2026-12-07 | S1_Master_Breakout_VCP | **ALLDIGI.NS** | 869.8 | 869.8 | 830.66 | 967.65 | +0 (+0.0%) |
+| 2026-12-07 | S1_Master_Breakout_VCP | **ALLDIGI.NS** | 869.8 | 869.8 | 830.66 | 967.65 | -0 (-0.0%) |
 | 2026-12-07 | S1_Master_Breakout_VCP | **RBA.NS** | 96.12 | 96.12 | 88.91 | 114.15 | +0 (+0.0%) |
 | 2026-12-07 | S1_Master_Breakout_VCP | **PRIVISCL.NS** | 3894.5 | 3894.5 | 3670.85 | 4453.62 | +0 (+0.0%) |
-| 2026-12-07 | S1_Master_Breakout_VCP | **TECHM.NS** | 963.05 | 963.05 | 905.26 | 1107.53 | +0 (+0.0%) |
+| 2026-12-07 | S1_Master_Breakout_VCP | **TECHM.NS** | 963.05 | 963.05 | 905.26 | 1107.53 | -0 (-0.0%) |
 | 2026-12-07 | S1_Master_Breakout_VCP | **JYOTICNC.NS** | 1183.5 | 1183.5 | 1093.51 | 1408.48 | +0 (+0.0%) |
 | 2026-12-07 | S1_Master_Breakout_VCP | **HCLTECH.NS** | 1512.0 | 1512.0 | 1421.26 | 1738.84 | +0 (+0.0%) |
-| 2026-12-07 | S1_Master_Breakout_VCP | **TI.NS** | 570.85 | 570.85 | 530.02 | 672.93 | +0 (+0.0%) |
+| 2026-12-07 | S1_Master_Breakout_VCP | **TI.NS** | 570.85 | 570.85 | 530.02 | 672.93 | -0 (-0.0%) |
 | 2026-12-07 | S1_Master_Breakout_VCP | **BECTORFOOD.NS** | 234.74 | 234.74 | 216.58 | 280.14 | +0 (+0.0%) |
-| 2026-12-07 | S1_Master_Breakout_VCP | **MANGLMCEM.NS** | 957.05 | 957.05 | 895.06 | 1112.02 | +0 (+0.0%) |
-| 2026-12-07 | S4_20EMA_Momentum_Pullback | **ALLDIGI.NS** | 869.8 | 869.8 | 830.66 | 955.91 | +0 (+0.0%) |
+| 2026-12-07 | S1_Master_Breakout_VCP | **MANGLMCEM.NS** | 957.05 | 957.05 | 895.06 | 1112.02 | -0 (-0.0%) |
+| 2026-12-07 | S4_20EMA_Momentum_Pullback | **ALLDIGI.NS** | 869.8 | 869.8 | 830.66 | 955.91 | -0 (-0.0%) |
 | 2026-12-07 | S4_20EMA_Momentum_Pullback | **RBA.NS** | 96.12 | 96.12 | 89.35 | 111.02 | +0 (+0.0%) |
 | 2026-12-07 | S4_20EMA_Momentum_Pullback | **SANATHAN.NS** | 600.25 | 600.25 | 551.29 | 707.95 | +0 (+0.0%) |
 | 2026-12-07 | S4_20EMA_Momentum_Pullback | **DRREDDY.NS** | 1437.0 | 1437.0 | 1372.34 | 1579.26 | +0 (+0.0%) |
-| 2026-12-07 | S4_20EMA_Momentum_Pullback | **TECHM.NS** | 963.05 | 963.05 | 907.83 | 1084.53 | +0 (+0.0%) |
+| 2026-12-07 | S4_20EMA_Momentum_Pullback | **TECHM.NS** | 963.05 | 963.05 | 907.83 | 1084.53 | -0 (-0.0%) |
 | 2026-12-07 | S4_20EMA_Momentum_Pullback | **GRANULES.NS** | 838.2 | 838.2 | 791.57 | 940.79 | +0 (+0.0%) |
 | 2026-12-07 | S4_20EMA_Momentum_Pullback | **DIXON.NS** | 13477.0 | 13477.0 | 12573.0 | 15465.8 | +0 (+0.0%) |
-| 2026-12-07 | S4_20EMA_Momentum_Pullback | **MANGLMCEM.NS** | 957.05 | 957.05 | 901.0 | 1080.36 | +0 (+0.0%) |
+| 2026-12-07 | S4_20EMA_Momentum_Pullback | **MANGLMCEM.NS** | 957.05 | 957.05 | 901.0 | 1080.36 | -0 (-0.0%) |
 | 2026-12-07 | S4_20EMA_Momentum_Pullback | **PERSISTENT.NS** | 6401.0 | 6401.0 | 6068.94 | 7131.54 | +0 (+0.0%) |
 | 2026-12-07 | S4_20EMA_Momentum_Pullback | **STYLAMIND.NS** | 3362.6 | 3362.6 | 3167.18 | 3792.53 | +0 (+0.0%) |
 | 2026-12-07 | S4_20EMA_Momentum_Pullback | **MPHASIS.NS** | 2480.0 | 2480.0 | 2320.86 | 2830.11 | +0 (+0.0%) |
