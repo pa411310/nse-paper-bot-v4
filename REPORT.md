@@ -1,8 +1,8 @@
 # Dual-Mode All-NSE Paper Trading Report (v4.1 Pro - EOD Precision)
-**Last Updated (IST):** 2026-12-08 16:11 IST | **Stocks Scanned:** 2071 NSE Equities
+**Last Updated (IST):** 2026-12-08 16:36 IST | **Stocks Scanned:** 2071 NSE Equities
 **Run Mode:** `EOD EXECUTION (Confirmed Candle Buys + Closing-Basis SL Active)`
 **Market Regime (Nifty 50 EMA + 18M ROC):** `BOTTOM ZONE AGGRESSIVE (100% Size | 18M ROC: 1.6%)`
-**Signal Funnel:** Raw (S1: 5 | S2: 1 | S3: 0 | S4: 9) -> Master Clean: 11 -> Fundamental Passed: 5 -> Master Bought: 5
+**Signal Funnel:** Raw (S1: 5 | S2: 1 | S3: 0 | S4: 9) -> Master Clean: 6 -> Fundamental Passed: 0 -> Master Bought: 0
 
 ---
 ## MODE 1: Individual 4 Strategies (Unlimited Slots - Rs. 20,000/Trade)
@@ -91,10 +91,10 @@
 | 2026-12-07 | S1_Master_Breakout_VCP | **BECTORFOOD.NS** | MC:7206Cr,DE:0.15,Inst:33% | 234.74 | 236.32 | 216.58 | 280.14 | +337 (+0.7%) |
 | 2026-12-07 | S4_20EMA_Momentum_Pullback | **SANATHAN.NS** | MC:5066Cr,DE:0.73,Inst:13% | 600.25 | 588.95 | 551.29 | 707.95 | -938 (-1.9%) |
 | 2026-12-08 | S4_20EMA_Momentum_Pullback | **HEROMOTOCO.NS** | MC:111590Cr,PE:19,ROE:27%,DE:0.06,Inst:39% | 5575.0 | 5575.0 | 5286.23 | 6210.29 | +0 (+0.0%) |
-| 2026-12-08 | S4_20EMA_Momentum_Pullback | **ROLEXRINGS.NS** | MC:5286Cr,PE:30,ROE:16%,Inst:29% | 201.51 | 201.51 | 184.68 | 238.53 | +0 (+0.0%) |
+| 2026-12-08 | S4_20EMA_Momentum_Pullback | **ROLEXRINGS.NS** | MC:5286Cr,PE:30,ROE:16%,Inst:29% | 201.51 | 201.51 | 184.68 | 238.53 | -0 (-0.0%) |
 | 2026-12-08 | S4_20EMA_Momentum_Pullback | **JINDALSTEL.NS** | MC:117260Cr,PE:41,DE:0.42,Inst:23% | 1151.9 | 1151.9 | 1098.64 | 1269.07 | +0 (+0.0%) |
-| 2026-12-08 | S4_20EMA_Momentum_Pullback | **SUPRAJIT.NS** | MC:6454Cr,PE:34,DE:0.63,Inst:22% | 470.55 | 470.55 | 442.88 | 531.43 | +0 (+0.0%) |
-| 2026-12-08 | S2_MACD_200EMA_Bounce | **HERITGFOOD.NS** | MC:3482Cr,PE:30,DE:0.34 | 375.3 | 375.3 | 354.5 | 416.9 | +0 (+0.0%) |
+| 2026-12-08 | S4_20EMA_Momentum_Pullback | **SUPRAJIT.NS** | MC:6454Cr,PE:34,DE:0.63,Inst:22% | 470.55 | 470.55 | 442.88 | 531.43 | -0 (-0.0%) |
+| 2026-12-08 | S2_MACD_200EMA_Bounce | **HERITGFOOD.NS** | MC:3482Cr,PE:30,DE:0.34 | 375.3 | 375.3 | 354.5 | 416.9 | -0 (-0.0%) |
 
 ### Mode 2 Closed Trades (Latest 30)
 
@@ -238,16 +238,16 @@
 | 2026-12-07 | S4_20EMA_Momentum_Pullback | **MPHASIS.NS** | 2480.0 | 2458.6 | 2320.86 | 2830.11 | -171 (-0.9%) |
 | 2026-12-08 | S1_Master_Breakout_VCP | **TITAN.NS** | 4828.7 | 4828.7 | 4584.25 | 5439.83 | +0 (+0.0%) |
 | 2026-12-08 | S1_Master_Breakout_VCP | **CPPLUS.NS** | 4524.6 | 4524.6 | 4193.32 | 5352.79 | +0 (+0.0%) |
-| 2026-12-08 | S2_MACD_200EMA_Bounce | **HERITGFOOD.NS** | 375.3 | 375.3 | 354.5 | 416.9 | +0 (+0.0%) |
-| 2026-12-08 | S4_20EMA_Momentum_Pullback | **ROLEXRINGS.NS** | 201.51 | 201.51 | 184.68 | 238.53 | +0 (+0.0%) |
+| 2026-12-08 | S2_MACD_200EMA_Bounce | **HERITGFOOD.NS** | 375.3 | 375.3 | 354.5 | 416.9 | -0 (-0.0%) |
+| 2026-12-08 | S4_20EMA_Momentum_Pullback | **ROLEXRINGS.NS** | 201.51 | 201.51 | 184.68 | 238.53 | -0 (-0.0%) |
 | 2026-12-08 | S4_20EMA_Momentum_Pullback | **TITAN.NS** | 4828.7 | 4828.7 | 4608.69 | 5312.71 | +0 (+0.0%) |
 | 2026-12-08 | S4_20EMA_Momentum_Pullback | **HEROMOTOCO.NS** | 5575.0 | 5575.0 | 5286.23 | 6210.29 | +0 (+0.0%) |
 | 2026-12-08 | S4_20EMA_Momentum_Pullback | **SATIN.NS** | 246.61 | 246.61 | 228.86 | 285.67 | +0 (+0.0%) |
 | 2026-12-08 | S4_20EMA_Momentum_Pullback | **CPPLUS.NS** | 4524.6 | 4524.6 | 4183.34 | 5275.36 | +0 (+0.0%) |
 | 2026-12-08 | S4_20EMA_Momentum_Pullback | **GVT&D.NS** | 4275.0 | 4275.0 | 3989.21 | 4903.73 | +0 (+0.0%) |
 | 2026-12-08 | S4_20EMA_Momentum_Pullback | **JINDALSTEL.NS** | 1151.9 | 1151.9 | 1098.64 | 1269.07 | +0 (+0.0%) |
-| 2026-12-08 | S4_20EMA_Momentum_Pullback | **SUPRAJIT.NS** | 470.55 | 470.55 | 442.88 | 531.43 | +0 (+0.0%) |
-| 2026-12-08 | S4_20EMA_Momentum_Pullback | **SUDARSCHEM.NS** | 1151.7 | 1151.7 | 1069.0 | 1333.63 | +0 (+0.0%) |
+| 2026-12-08 | S4_20EMA_Momentum_Pullback | **SUPRAJIT.NS** | 470.55 | 470.55 | 442.88 | 531.43 | -0 (-0.0%) |
+| 2026-12-08 | S4_20EMA_Momentum_Pullback | **SUDARSCHEM.NS** | 1151.7 | 1151.7 | 1069.0 | 1333.63 | -0 (-0.0%) |
 
 ### Mode 1 Closed Trades (Latest 30)
 
