@@ -1,8 +1,8 @@
 # Dual-Mode All-NSE Paper Trading Report (v4.1 Pro - EOD Precision)
-**Last Updated (IST):** 2026-12-11 16:47 IST | **Stocks Scanned:** 2060 NSE Equities
+**Last Updated (IST):** 2026-12-11 17:12 IST | **Stocks Scanned:** 2060 NSE Equities
 **Run Mode:** `EOD EXECUTION (Confirmed Candle Buys + Closing-Basis SL Active)`
 **Market Regime (Nifty 50 EMA + 18M ROC):** `BOTTOM ZONE AGGRESSIVE (100% Size | 18M ROC: 1.6%)`
-**Signal Funnel:** Raw (S1: 3 | S2: 2 | S3: 5 | S4: 11) -> Master Clean: 16 -> Fundamental Passed: 8 -> Master Bought: 8
+**Signal Funnel:** Raw (S1: 3 | S2: 2 | S3: 5 | S4: 11) -> Master Clean: 8 -> Fundamental Passed: 0 -> Master Bought: 0
 
 ---
 ## MODE 1: Individual 4 Strategies (Unlimited Slots - Rs. 20,000/Trade)
@@ -113,8 +113,8 @@
 | 2026-12-11 | S3_Channel_Support_Swing | **AUTOAXLES.NS** | MC:2662Cr,PE:13,ROE:18%,Inst:16% | 1761.9 | 1761.9 | 1676.82 | 1896.35 | +0 (+0.0%) |
 | 2026-12-11 | S4_20EMA_Momentum_Pullback | **ISGEC.NS** | MC:7404Cr,PE:31,DE:0.26,Inst:11% | 1007.0 | 1007.0 | 949.34 | 1133.85 | +0 (+0.0%) |
 | 2026-12-11 | S4_20EMA_Momentum_Pullback | **AXISBANK.NS** | MC:457268Cr,PE:15,Inst:71% | 1467.5 | 1467.5 | 1401.46 | 1612.78 | +0 (+0.0%) |
-| 2026-12-11 | S3_Channel_Support_Swing | **BFINVEST.NS** | MC:1584Cr,DE:0.00 | 420.55 | 420.55 | 395.91 | 475.16 | +0 (+0.0%) |
-| 2026-12-11 | S3_Channel_Support_Swing | **ALEMBICLTD.NS** | MC:2701Cr | 105.2 | 105.2 | 97.52 | 117.05 | +0 (+0.0%) |
+| 2026-12-11 | S3_Channel_Support_Swing | **BFINVEST.NS** | MC:1584Cr,DE:0.00 | 420.55 | 420.55 | 395.91 | 475.16 | -0 (-0.0%) |
+| 2026-12-11 | S3_Channel_Support_Swing | **ALEMBICLTD.NS** | MC:2701Cr | 105.2 | 105.2 | 97.52 | 117.05 | -0 (-0.0%) |
 
 ### Mode 2 Closed Trades (Latest 30)
 
@@ -299,17 +299,17 @@
 | 2026-12-10 | S4_20EMA_Momentum_Pullback | **BIL.NS** | 1125.6 | 1123.4 | 1018.67 | 1360.85 | -37 (-0.2%) |
 | 2026-12-10 | S4_20EMA_Momentum_Pullback | **SOLARA.NS** | 654.45 | 671.5 | 606.22 | 760.55 | +512 (+2.6%) |
 | 2026-12-11 | S1_Master_Breakout_VCP | **CRAFTSMAN.NS** | 13606.0 | 13606.0 | 12685.28 | 15907.8 | +0 (+0.0%) |
-| 2026-12-11 | S1_Master_Breakout_VCP | **SUNDRMFAST.NS** | 1074.2 | 1074.2 | 1003.65 | 1250.57 | +0 (+0.0%) |
+| 2026-12-11 | S1_Master_Breakout_VCP | **SUNDRMFAST.NS** | 1074.2 | 1074.2 | 1003.65 | 1250.57 | -0 (-0.0%) |
 | 2026-12-11 | S1_Master_Breakout_VCP | **SOLARA.NS** | 671.5 | 671.5 | 616.75 | 808.38 | +0 (+0.0%) |
 | 2026-12-11 | S2_MACD_200EMA_Bounce | **GANDHAR.NS** | 246.85 | 246.85 | 223.4 | 293.75 | +0 (+0.0%) |
 | 2026-12-11 | S2_MACD_200EMA_Bounce | **HLEGLAS.NS** | 407.1 | 407.1 | 375.61 | 470.08 | +0 (+0.0%) |
-| 2026-12-11 | S3_Channel_Support_Swing | **BECTORFOOD.NS** | 218.56 | 218.56 | 201.32 | 246.01 | +0 (+0.0%) |
-| 2026-12-11 | S3_Channel_Support_Swing | **BFINVEST.NS** | 420.55 | 420.55 | 395.91 | 475.16 | +0 (+0.0%) |
-| 2026-12-11 | S3_Channel_Support_Swing | **ALEMBICLTD.NS** | 105.2 | 105.2 | 97.52 | 117.05 | +0 (+0.0%) |
+| 2026-12-11 | S3_Channel_Support_Swing | **BECTORFOOD.NS** | 218.56 | 218.56 | 201.32 | 246.01 | -0 (-0.0%) |
+| 2026-12-11 | S3_Channel_Support_Swing | **BFINVEST.NS** | 420.55 | 420.55 | 395.91 | 475.16 | -0 (-0.0%) |
+| 2026-12-11 | S3_Channel_Support_Swing | **ALEMBICLTD.NS** | 105.2 | 105.2 | 97.52 | 117.05 | -0 (-0.0%) |
 | 2026-12-11 | S3_Channel_Support_Swing | **AUTOAXLES.NS** | 1761.9 | 1761.9 | 1676.82 | 1896.35 | +0 (+0.0%) |
-| 2026-12-11 | S4_20EMA_Momentum_Pullback | **DEVYANI.NS** | 128.29 | 128.29 | 120.08 | 146.34 | +0 (+0.0%) |
-| 2026-12-11 | S4_20EMA_Momentum_Pullback | **SHRIPISTON.NS** | 4337.9 | 4337.9 | 4110.92 | 4837.26 | +0 (+0.0%) |
-| 2026-12-11 | S4_20EMA_Momentum_Pullback | **SUNDRMFAST.NS** | 1074.2 | 1074.2 | 999.9 | 1237.66 | +0 (+0.0%) |
+| 2026-12-11 | S4_20EMA_Momentum_Pullback | **DEVYANI.NS** | 128.29 | 128.29 | 120.08 | 146.34 | -0 (-0.0%) |
+| 2026-12-11 | S4_20EMA_Momentum_Pullback | **SHRIPISTON.NS** | 4337.9 | 4337.9 | 4110.92 | 4837.26 | -0 (-0.0%) |
+| 2026-12-11 | S4_20EMA_Momentum_Pullback | **SUNDRMFAST.NS** | 1074.2 | 1074.2 | 999.9 | 1237.66 | -0 (-0.0%) |
 | 2026-12-11 | S4_20EMA_Momentum_Pullback | **CHOICEIN.NS** | 769.4 | 769.4 | 734.78 | 845.57 | +0 (+0.0%) |
 | 2026-12-11 | S4_20EMA_Momentum_Pullback | **ISGEC.NS** | 1007.0 | 1007.0 | 949.34 | 1133.85 | +0 (+0.0%) |
 | 2026-12-11 | S4_20EMA_Momentum_Pullback | **SHADOWFAX.NS** | 323.1 | 323.1 | 301.04 | 371.64 | +0 (+0.0%) |
