@@ -1,8 +1,8 @@
 # Dual-Mode All-NSE Paper Trading Report (v4.1 Pro - EOD Precision)
-**Last Updated (IST):** 2026-12-14 17:09 IST | **Stocks Scanned:** 2074 NSE Equities
+**Last Updated (IST):** 2026-12-14 17:29 IST | **Stocks Scanned:** 2074 NSE Equities
 **Run Mode:** `EOD EXECUTION (Confirmed Candle Buys + Closing-Basis SL Active)`
 **Market Regime (Nifty 50 EMA + 18M ROC):** `BOTTOM ZONE AGGRESSIVE (100% Size | 18M ROC: 1.6%)`
-**Signal Funnel:** Raw (S1: 9 | S2: 3 | S3: 0 | S4: 11) -> Master Clean: 11 -> Fundamental Passed: 3 -> Master Bought: 3
+**Signal Funnel:** Raw (S1: 9 | S2: 3 | S3: 0 | S4: 11) -> Master Clean: 8 -> Fundamental Passed: 0 -> Master Bought: 0
 
 ---
 ## MODE 1: Individual 4 Strategies (Unlimited Slots - Rs. 20,000/Trade)
@@ -121,7 +121,7 @@
 | 2026-12-14 | S4_20EMA_Momentum_Pullback | **LODHA.NS** | MC:125405Cr,PE:29,ROE:19%,DE:0.41,Inst:20% | 1255.4 | 1259.2 | 1166.45 | 1451.1 | +148 (+0.3%) |
 | 2026-12-14 | CONFLUENCE:S1+S4 | **DIFFNKG.NS** | MC:1743Cr,PE:30,DE:0.07 | 469.5 | 469.5 | 433.89 | 558.51 | +0 (+0.0%) |
 | 2026-12-14 | S4_20EMA_Momentum_Pullback | **SPAL.NS** | MC:2634Cr,DE:0.45,Inst:15% | 209.6 | 209.6 | 189.69 | 253.41 | +0 (+0.0%) |
-| 2026-12-14 | S2_MACD_200EMA_Bounce | **MGL.NS** | MC:11040Cr,PE:17,DE:0.05,Inst:36% | 1117.7 | 1117.7 | 1065.9 | 1221.31 | +0 (+0.0%) |
+| 2026-12-14 | S2_MACD_200EMA_Bounce | **MGL.NS** | MC:11040Cr,PE:17,DE:0.05,Inst:36% | 1117.7 | 1117.7 | 1065.9 | 1221.31 | -0 (-0.0%) |
 
 ### Mode 2 Closed Trades (Latest 30)
 
@@ -338,8 +338,8 @@
 | 2026-12-14 | S4_20EMA_Momentum_Pullback | **GCSL.NS** | 902.0 | 901.35 | 846.65 | 1023.77 | -14 (-0.1%) |
 | 2026-12-14 | S4_20EMA_Momentum_Pullback | **BAJAJ-AUTO.NS** | 10615.0 | 10633.0 | 10115.82 | 11713.2 | +18 (+0.2%) |
 | 2026-12-14 | S1_Master_Breakout_VCP | **DIFFNKG.NS** | 469.5 | 469.5 | 433.89 | 558.51 | +0 (+0.0%) |
-| 2026-12-14 | S2_MACD_200EMA_Bounce | **MGL.NS** | 1117.7 | 1117.7 | 1065.9 | 1221.31 | +0 (+0.0%) |
-| 2026-12-14 | S4_20EMA_Momentum_Pullback | **XPROINDIA.NS** | 1190.6 | 1190.6 | 1093.45 | 1404.32 | +0 (+0.0%) |
+| 2026-12-14 | S2_MACD_200EMA_Bounce | **MGL.NS** | 1117.7 | 1117.7 | 1065.9 | 1221.31 | -0 (-0.0%) |
+| 2026-12-14 | S4_20EMA_Momentum_Pullback | **XPROINDIA.NS** | 1190.6 | 1190.6 | 1093.45 | 1404.32 | -0 (-0.0%) |
 | 2026-12-14 | S4_20EMA_Momentum_Pullback | **DIFFNKG.NS** | 469.5 | 469.5 | 437.46 | 540.0 | +0 (+0.0%) |
 | 2026-12-14 | S4_20EMA_Momentum_Pullback | **SPAL.NS** | 209.6 | 209.6 | 189.69 | 253.41 | +0 (+0.0%) |
 | 2026-12-14 | S4_20EMA_Momentum_Pullback | **MEDANTA.NS** | 1540.4 | 1540.4 | 1449.82 | 1739.67 | +0 (+0.0%) |
