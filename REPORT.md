@@ -1,8 +1,8 @@
 # Dual-Mode All-NSE Paper Trading Report (v4.1 Pro - EOD Precision)
-**Last Updated (IST):** 2026-12-15 16:49 IST | **Stocks Scanned:** 2072 NSE Equities
+**Last Updated (IST):** 2026-12-15 17:17 IST | **Stocks Scanned:** 2072 NSE Equities
 **Run Mode:** `EOD EXECUTION (Confirmed Candle Buys + Closing-Basis SL Active)`
 **Market Regime (Nifty 50 EMA + 18M ROC):** `BOTTOM ZONE AGGRESSIVE (100% Size | 18M ROC: 1.5%)`
-**Signal Funnel:** Raw (S1: 4 | S2: 2 | S3: 0 | S4: 11) -> Master Clean: 11 -> Fundamental Passed: 4 -> Master Bought: 4
+**Signal Funnel:** Raw (S1: 4 | S2: 2 | S3: 0 | S4: 11) -> Master Clean: 7 -> Fundamental Passed: 0 -> Master Bought: 0
 
 ---
 ## MODE 1: Individual 4 Strategies (Unlimited Slots - Rs. 20,000/Trade)
@@ -341,11 +341,11 @@
 | 2026-12-14 | S4_20EMA_Momentum_Pullback | **MEDANTA.NS** | 1540.4 | 1522.0 | 1449.82 | 1739.67 | -221 (-1.2%) |
 | 2026-12-15 | S1_Master_Breakout_VCP | **BLUESTONE.NS** | 743.4 | 743.4 | 678.17 | 906.47 | +0 (+0.0%) |
 | 2026-12-15 | S1_Master_Breakout_VCP | **LT.NS** | 4261.0 | 4261.0 | 4069.26 | 4740.36 | +0 (+0.0%) |
-| 2026-12-15 | S1_Master_Breakout_VCP | **SUNPHARMA.NS** | 2042.6 | 2042.6 | 1950.68 | 2272.39 | +0 (+0.0%) |
+| 2026-12-15 | S1_Master_Breakout_VCP | **SUNPHARMA.NS** | 2042.6 | 2042.6 | 1950.68 | 2272.39 | -0 (-0.0%) |
 | 2026-12-15 | S2_MACD_200EMA_Bounce | **GOODLUCK.NS** | 515.2 | 515.2 | 470.52 | 604.55 | +0 (+0.0%) |
 | 2026-12-15 | S2_MACD_200EMA_Bounce | **SHAREINDIA.NS** | 176.3 | 176.3 | 164.66 | 199.58 | +0 (+0.0%) |
 | 2026-12-15 | S4_20EMA_Momentum_Pullback | **HNDFDS.NS** | 572.75 | 572.75 | 542.48 | 639.35 | +0 (+0.0%) |
-| 2026-12-15 | S4_20EMA_Momentum_Pullback | **UNITEDPOLY.NS** | 58.48 | 58.48 | 52.95 | 70.64 | +0 (+0.0%) |
+| 2026-12-15 | S4_20EMA_Momentum_Pullback | **UNITEDPOLY.NS** | 58.48 | 58.48 | 52.95 | 70.64 | -0 (-0.0%) |
 | 2026-12-15 | S4_20EMA_Momentum_Pullback | **BLUESTONE.NS** | 743.4 | 743.4 | 684.7 | 872.55 | +0 (+0.0%) |
 | 2026-12-15 | S4_20EMA_Momentum_Pullback | **CUPID.NS** | 442.25 | 442.25 | 404.51 | 525.27 | +0 (+0.0%) |
 | 2026-12-15 | S4_20EMA_Momentum_Pullback | **PGEL.NS** | 570.0 | 570.0 | 533.68 | 649.9 | +0 (+0.0%) |
