@@ -1,8 +1,8 @@
 # Dual-Mode All-NSE Paper Trading Report (v4.1 Pro - EOD Precision)
-**Last Updated (IST):** 2026-12-16 16:02 IST | **Stocks Scanned:** 2070 NSE Equities
+**Last Updated (IST):** 2026-12-16 16:25 IST | **Stocks Scanned:** 2070 NSE Equities
 **Run Mode:** `EOD EXECUTION (Confirmed Candle Buys + Closing-Basis SL Active)`
 **Market Regime (Nifty 50 EMA + 18M ROC):** `BOTTOM ZONE AGGRESSIVE (100% Size | 18M ROC: 0.6%)`
-**Signal Funnel:** Raw (S1: 1 | S2: 1 | S3: 3 | S4: 10) -> Master Clean: 10 -> Fundamental Passed: 8 -> Master Bought: 8
+**Signal Funnel:** Raw (S1: 1 | S2: 1 | S3: 3 | S4: 10) -> Master Clean: 2 -> Fundamental Passed: 0 -> Master Bought: 0
 
 ---
 ## MODE 1: Individual 4 Strategies (Unlimited Slots - Rs. 20,000/Trade)
@@ -120,11 +120,11 @@
 | 2026-12-16 | CONFLUENCE:S2+S4 | **HARSHA.NS** | MC:3988Cr | 438.1 | 438.1 | 413.24 | 491.6 | +0 (+0.0%) |
 | 2026-12-16 | S4_20EMA_Momentum_Pullback | **KOLTEPATIL.NS** | MC:4436Cr | 500.25 | 500.25 | 460.51 | 587.68 | +0 (+0.0%) |
 | 2026-12-16 | S1_Master_Breakout_VCP | **SUNPHARMA.NS** | MC:500093Cr | 2084.3 | 2084.3 | 1990.51 | 2318.78 | +0 (+0.0%) |
-| 2026-12-16 | S3_Channel_Support_Swing | **J&KBANK.NS** | MC:16212Cr | 147.23 | 147.23 | 135.36 | 168.49 | +0 (+0.0%) |
+| 2026-12-16 | S3_Channel_Support_Swing | **J&KBANK.NS** | MC:16212Cr | 147.23 | 147.23 | 135.36 | 168.49 | -0 (-0.0%) |
 | 2026-12-16 | S3_Channel_Support_Swing | **WESTLIFE.NS** | MC:9722Cr | 626.4 | 626.4 | 581.16 | 716.36 | +0 (+0.0%) |
-| 2026-12-16 | S4_20EMA_Momentum_Pullback | **BHEL.NS** | MC:155665Cr | 447.05 | 447.05 | 423.44 | 498.99 | +0 (+0.0%) |
+| 2026-12-16 | S4_20EMA_Momentum_Pullback | **BHEL.NS** | MC:155665Cr | 447.05 | 447.05 | 423.44 | 498.99 | -0 (-0.0%) |
 | 2026-12-16 | S4_20EMA_Momentum_Pullback | **PVRINOX.NS** | MC:16571Cr | 1721.9 | 1721.9 | 1624.32 | 1936.57 | +0 (+0.0%) |
-| 2026-12-16 | S4_20EMA_Momentum_Pullback | **PARAS.NS** | MC:12218Cr | 1516.2 | 1516.2 | 1383.67 | 1807.76 | +0 (+0.0%) |
+| 2026-12-16 | S4_20EMA_Momentum_Pullback | **PARAS.NS** | MC:12218Cr | 1516.2 | 1516.2 | 1383.67 | 1807.76 | -0 (-0.0%) |
 
 ### Mode 2 Closed Trades (Latest 30)
 
@@ -353,15 +353,15 @@
 | 2026-12-15 | S4_20EMA_Momentum_Pullback | **LT.NS** | 4261.0 | 4290.0 | 4069.26 | 4682.84 | +116 (+0.7%) |
 | 2026-12-15 | S4_20EMA_Momentum_Pullback | **SAPPHIRE.NS** | 211.22 | 202.22 | 196.16 | 244.35 | -846 (-4.3%) |
 | 2026-12-16 | S2_MACD_200EMA_Bounce | **HARSHA.NS** | 438.1 | 438.1 | 413.24 | 487.83 | +0 (+0.0%) |
-| 2026-12-16 | S3_Channel_Support_Swing | **J&KBANK.NS** | 147.23 | 147.23 | 135.36 | 168.49 | +0 (+0.0%) |
-| 2026-12-16 | S3_Channel_Support_Swing | **GAIL.NS** | 187.26 | 187.26 | 178.15 | 200.97 | +0 (+0.0%) |
+| 2026-12-16 | S3_Channel_Support_Swing | **J&KBANK.NS** | 147.23 | 147.23 | 135.36 | 168.49 | -0 (-0.0%) |
+| 2026-12-16 | S3_Channel_Support_Swing | **GAIL.NS** | 187.26 | 187.26 | 178.15 | 200.97 | -0 (-0.0%) |
 | 2026-12-16 | S4_20EMA_Momentum_Pullback | **KOLTEPATIL.NS** | 500.25 | 500.25 | 460.51 | 587.68 | +0 (+0.0%) |
 | 2026-12-16 | S4_20EMA_Momentum_Pullback | **EMKAY.NS** | 265.0 | 265.0 | 243.24 | 312.87 | +0 (+0.0%) |
 | 2026-12-16 | S4_20EMA_Momentum_Pullback | **HARSHA.NS** | 438.1 | 438.1 | 413.78 | 491.6 | +0 (+0.0%) |
 | 2026-12-16 | S4_20EMA_Momentum_Pullback | **SSWL.NS** | 470.2 | 470.2 | 425.53 | 568.47 | +0 (+0.0%) |
-| 2026-12-16 | S4_20EMA_Momentum_Pullback | **BHEL.NS** | 447.05 | 447.05 | 423.44 | 498.99 | +0 (+0.0%) |
+| 2026-12-16 | S4_20EMA_Momentum_Pullback | **BHEL.NS** | 447.05 | 447.05 | 423.44 | 498.99 | -0 (-0.0%) |
 | 2026-12-16 | S4_20EMA_Momentum_Pullback | **PVRINOX.NS** | 1721.9 | 1721.9 | 1624.32 | 1936.57 | +0 (+0.0%) |
-| 2026-12-16 | S4_20EMA_Momentum_Pullback | **PARAS.NS** | 1516.2 | 1516.2 | 1383.67 | 1807.76 | +0 (+0.0%) |
+| 2026-12-16 | S4_20EMA_Momentum_Pullback | **PARAS.NS** | 1516.2 | 1516.2 | 1383.67 | 1807.76 | -0 (-0.0%) |
 
 ### Mode 1 Closed Trades (Latest 30)
 
