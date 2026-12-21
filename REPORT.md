@@ -1,8 +1,8 @@
 # Dual-Mode All-NSE Paper Trading Report (v4.1 Pro - EOD Precision)
-**Last Updated (IST):** 2026-12-21 16:04 IST | **Stocks Scanned:** 2075 NSE Equities
+**Last Updated (IST):** 2026-12-21 16:27 IST | **Stocks Scanned:** 2075 NSE Equities
 **Run Mode:** `EOD EXECUTION (Confirmed Candle Buys + Closing-Basis SL Active)`
 **Market Regime (Nifty 50 EMA + 18M ROC):** `BOTTOM ZONE AGGRESSIVE (100% Size | 18M ROC: 0.2%)`
-**Signal Funnel:** Raw (S1: 5 | S2: 0 | S3: 3 | S4: 8) -> Master Clean: 9 -> Fundamental Passed: 6 -> Master Bought: 6
+**Signal Funnel:** Raw (S1: 5 | S2: 0 | S3: 3 | S4: 8) -> Master Clean: 3 -> Fundamental Passed: 0 -> Master Bought: 0
 
 ---
 ## MODE 1: Individual 4 Strategies (Unlimited Slots - Rs. 20,000/Trade)
@@ -135,11 +135,11 @@
 | 2026-12-18 | S4_20EMA_Momentum_Pullback | **TIMETECHNO.NS** | MC:9859Cr,PE:19,DE:0.15,Inst:22% | 199.74 | 200.15 | 185.75 | 230.53 | +102 (+0.2%) |
 | 2026-12-18 | S4_20EMA_Momentum_Pullback | **YATHARTH.NS** | MC:12373Cr,DE:0.25,Inst:11% | 1131.2 | 1114.9 | 1067.88 | 1270.5 | -717 (-1.4%) |
 | 2026-12-18 | S4_20EMA_Momentum_Pullback | **TATVA.NS** | MC:4021Cr,DE:0.21 | 1719.0 | 1762.2 | 1594.9 | 1992.01 | +1253 (+2.5%) |
-| 2026-12-21 | CONFLUENCE:S1+S4 | **METROPOLIS.NS** | MC:13758Cr,DE:0.16,Inst:43% | 662.8 | 662.8 | 612.22 | 774.08 | +0 (+0.0%) |
+| 2026-12-21 | CONFLUENCE:S1+S4 | **METROPOLIS.NS** | MC:13758Cr,DE:0.16,Inst:43% | 662.8 | 662.8 | 612.22 | 774.08 | -0 (-0.0%) |
 | 2026-12-21 | S1_Master_Breakout_VCP | **NITINSPIN.NS** | MC:4372Cr,PE:16,ROE:18%,Inst:16% | 777.7 | 777.7 | 726.11 | 906.67 | +0 (+0.0%) |
 | 2026-12-21 | S4_20EMA_Momentum_Pullback | **LUMAXTECH.NS** | MC:16947Cr,ROE:28%,DE:0.67,Inst:21% | 2486.5 | 2486.5 | 2313.43 | 2867.26 | +0 (+0.0%) |
 | 2026-12-21 | S3_Channel_Support_Swing | **JLHL.NS** | MC:10182Cr,DE:0.41,Inst:24% | 310.6 | 310.6 | 282.73 | 354.02 | +0 (+0.0%) |
-| 2026-12-21 | S4_20EMA_Momentum_Pullback | **SMSPHARMA.NS** | MC:4753Cr,PE:40,DE:0.41 | 507.55 | 507.55 | 475.98 | 577.01 | +0 (+0.0%) |
+| 2026-12-21 | S4_20EMA_Momentum_Pullback | **SMSPHARMA.NS** | MC:4753Cr,PE:40,DE:0.41 | 507.55 | 507.55 | 475.98 | 577.01 | -0 (-0.0%) |
 | 2026-12-21 | S4_20EMA_Momentum_Pullback | **BOROLTD.NS** | MC:4039Cr,DE:0.21 | 337.75 | 337.75 | 314.28 | 389.39 | +0 (+0.0%) |
 
 ### Mode 2 Closed Trades (Latest 30)
@@ -393,15 +393,15 @@
 | 2026-12-18 | S4_20EMA_Momentum_Pullback | **PGHL.NS** | 5819.0 | 5707.5 | 5549.64 | 6411.59 | -334 (-1.9%) |
 | 2026-12-18 | S4_20EMA_Momentum_Pullback | **MODIS.NS** | 441.05 | 459.8 | 408.22 | 513.28 | +844 (+4.2%) |
 | 2026-12-18 | S4_20EMA_Momentum_Pullback | **UDS.NS** | 227.54 | 220.18 | 211.03 | 263.86 | -640 (-3.2%) |
-| 2026-12-21 | S1_Master_Breakout_VCP | **METROPOLIS.NS** | 662.8 | 662.8 | 623.09 | 762.07 | +0 (+0.0%) |
+| 2026-12-21 | S1_Master_Breakout_VCP | **METROPOLIS.NS** | 662.8 | 662.8 | 623.09 | 762.07 | -0 (-0.0%) |
 | 2026-12-21 | S1_Master_Breakout_VCP | **NITINSPIN.NS** | 777.7 | 777.7 | 726.11 | 906.67 | +0 (+0.0%) |
 | 2026-12-21 | S1_Master_Breakout_VCP | **VENUSPIPES.NS** | 1815.3 | 1815.3 | 1689.29 | 2130.33 | +0 (+0.0%) |
 | 2026-12-21 | S3_Channel_Support_Swing | **JLHL.NS** | 310.6 | 310.6 | 282.73 | 354.02 | +0 (+0.0%) |
 | 2026-12-21 | S3_Channel_Support_Swing | **PHOENIXLTD.NS** | 2237.0 | 2237.0 | 2095.53 | 2539.05 | +0 (+0.0%) |
-| 2026-12-21 | S4_20EMA_Momentum_Pullback | **METROPOLIS.NS** | 662.8 | 662.8 | 612.22 | 774.08 | +0 (+0.0%) |
+| 2026-12-21 | S4_20EMA_Momentum_Pullback | **METROPOLIS.NS** | 662.8 | 662.8 | 612.22 | 774.08 | -0 (-0.0%) |
 | 2026-12-21 | S4_20EMA_Momentum_Pullback | **BOROLTD.NS** | 337.75 | 337.75 | 314.28 | 389.39 | +0 (+0.0%) |
-| 2026-12-21 | S4_20EMA_Momentum_Pullback | **SMSPHARMA.NS** | 507.55 | 507.55 | 475.98 | 577.01 | +0 (+0.0%) |
-| 2026-12-21 | S4_20EMA_Momentum_Pullback | **SHANTIGEAR.NS** | 559.3 | 559.3 | 509.58 | 668.69 | +0 (+0.0%) |
+| 2026-12-21 | S4_20EMA_Momentum_Pullback | **SMSPHARMA.NS** | 507.55 | 507.55 | 475.98 | 577.01 | -0 (-0.0%) |
+| 2026-12-21 | S4_20EMA_Momentum_Pullback | **SHANTIGEAR.NS** | 559.3 | 559.3 | 509.58 | 668.69 | -0 (-0.0%) |
 | 2026-12-21 | S4_20EMA_Momentum_Pullback | **LUMAXTECH.NS** | 2486.5 | 2486.5 | 2313.43 | 2867.26 | +0 (+0.0%) |
 | 2026-12-21 | S4_20EMA_Momentum_Pullback | **ACUTAAS.NS** | 4356.1 | 4356.1 | 4104.14 | 4910.4 | +0 (+0.0%) |
 
