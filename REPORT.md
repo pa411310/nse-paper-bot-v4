@@ -1,5 +1,5 @@
 # Dual-Mode All-NSE Paper Trading Report (v4.1 Pro - EOD Precision)
-**Last Updated (IST):** 2026-12-22 20:45 IST | **Stocks Scanned:** 2075 NSE Equities
+**Last Updated (IST):** 2026-12-22 22:46 IST | **Stocks Scanned:** 2075 NSE Equities
 **Run Mode:** `EOD EXECUTION (Confirmed Candle Buys + Closing-Basis SL Active)`
 **Market Regime (Nifty 50 EMA + 18M ROC):** `BOTTOM ZONE AGGRESSIVE (100% Size | 18M ROC: -0.2%)`
 **Signal Funnel:** Raw (S1: 6 | S2: 0 | S3: 6 | S4: 16) -> Master Clean: 9 -> Fundamental Passed: 0 -> Master Bought: 0
