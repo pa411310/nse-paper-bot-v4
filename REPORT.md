@@ -1,8 +1,8 @@
 # Dual-Mode All-NSE Paper Trading Report (v4.1 Pro - EOD Precision)
-**Last Updated (IST):** 2026-12-22 17:42 IST | **Stocks Scanned:** 2075 NSE Equities
+**Last Updated (IST):** 2026-12-22 20:45 IST | **Stocks Scanned:** 2075 NSE Equities
 **Run Mode:** `EOD EXECUTION (Confirmed Candle Buys + Closing-Basis SL Active)`
-**Market Regime (Nifty 50 EMA + 18M ROC):** `BOTTOM ZONE AGGRESSIVE (100% Size | 18M ROC: 0.2%)`
-**Signal Funnel:** Raw (S1: 6 | S2: 0 | S3: 6 | S4: 16) -> Master Clean: 15 -> Fundamental Passed: 6 -> Master Bought: 6
+**Market Regime (Nifty 50 EMA + 18M ROC):** `BOTTOM ZONE AGGRESSIVE (100% Size | 18M ROC: -0.2%)`
+**Signal Funnel:** Raw (S1: 6 | S2: 0 | S3: 6 | S4: 16) -> Master Clean: 9 -> Fundamental Passed: 0 -> Master Bought: 0
 
 ---
 ## MODE 1: Individual 4 Strategies (Unlimited Slots - Rs. 20,000/Trade)
@@ -139,11 +139,11 @@
 | 2026-12-21 | S4_20EMA_Momentum_Pullback | **SMSPHARMA.NS** | MC:4753Cr,PE:40,DE:0.41 | 507.55 | 517.95 | 475.98 | 577.01 | +1019 (+2.0%) |
 | 2026-12-21 | S4_20EMA_Momentum_Pullback | **BOROLTD.NS** | MC:4039Cr,DE:0.21 | 337.75 | 321.5 | 314.28 | 389.39 | -2405 (-4.8%) |
 | 2026-12-22 | CONFLUENCE:S1+S4 | **GODREJAGRO.NS** | MC:11539Cr,PE:25,ROE:21%,Inst:10% | 599.75 | 599.75 | 563.6 | 690.14 | +0 (+0.0%) |
-| 2026-12-22 | CONFLUENCE:S1+S4 | **LTTS.NS** | MC:49971Cr,PE:37,ROE:20%,DE:0.08,Inst:14% | 4709.8 | 4709.8 | 4413.52 | 5361.62 | +0 (+0.0%) |
-| 2026-12-22 | S4_20EMA_Momentum_Pullback | **WABAG.NS** | MC:11829Cr,PE:28,ROE:16%,DE:0.07,Inst:21% | 1891.2 | 1891.2 | 1797.96 | 2096.33 | +0 (+0.0%) |
+| 2026-12-22 | CONFLUENCE:S1+S4 | **LTTS.NS** | MC:49971Cr,PE:37,ROE:20%,DE:0.08,Inst:14% | 4709.8 | 4709.8 | 4413.52 | 5361.62 | -0 (-0.0%) |
+| 2026-12-22 | S4_20EMA_Momentum_Pullback | **WABAG.NS** | MC:11829Cr,PE:28,ROE:16%,DE:0.07,Inst:21% | 1891.2 | 1891.2 | 1797.96 | 2096.33 | -0 (-0.0%) |
 | 2026-12-22 | S3_Channel_Support_Swing | **UNOMINDA.NS** | MC:77496Cr,ROE:19%,DE:0.37,Inst:20% | 1342.0 | 1342.0 | 1266.43 | 1460.94 | +0 (+0.0%) |
 | 2026-12-22 | S3_Channel_Support_Swing | **PHOENIXLTD.NS** | MC:79660Cr,DE:0.54,Inst:37% | 2227.0 | 2227.0 | 2088.06 | 2539.05 | +0 (+0.0%) |
-| 2026-12-22 | S4_20EMA_Momentum_Pullback | **YASHO.NS** | MC:4353Cr,ROE:18% | 3610.4 | 3610.4 | 3357.56 | 4166.64 | +0 (+0.0%) |
+| 2026-12-22 | S4_20EMA_Momentum_Pullback | **YASHO.NS** | MC:4353Cr,ROE:18% | 3610.4 | 3610.4 | 3357.56 | 4166.64 | -0 (-0.0%) |
 
 ### Mode 2 Closed Trades (Latest 30)
 
@@ -392,24 +392,24 @@
 | 2026-12-21 | S4_20EMA_Momentum_Pullback | **LUMAXTECH.NS** | 2486.5 | 2438.4 | 2313.43 | 2867.26 | -385 (-1.9%) |
 | 2026-12-21 | S4_20EMA_Momentum_Pullback | **ACUTAAS.NS** | 4356.1 | 4443.5 | 4104.14 | 4910.4 | +350 (+2.0%) |
 | 2026-12-22 | S1_Master_Breakout_VCP | **GODREJAGRO.NS** | 599.75 | 599.75 | 563.6 | 690.14 | +0 (+0.0%) |
-| 2026-12-22 | S1_Master_Breakout_VCP | **LTTS.NS** | 4709.8 | 4709.8 | 4452.77 | 5352.38 | +0 (+0.0%) |
+| 2026-12-22 | S1_Master_Breakout_VCP | **LTTS.NS** | 4709.8 | 4709.8 | 4452.77 | 5352.38 | -0 (-0.0%) |
 | 2026-12-22 | S1_Master_Breakout_VCP | **ACUTAAS.NS** | 4443.5 | 4443.5 | 4158.48 | 5156.04 | +0 (+0.0%) |
-| 2026-12-22 | S1_Master_Breakout_VCP | **FSL.NS** | 304.9 | 304.9 | 286.09 | 351.93 | +0 (+0.0%) |
-| 2026-12-22 | S1_Master_Breakout_VCP | **ALEMBICLTD.NS** | 113.53 | 113.53 | 104.56 | 135.96 | +0 (+0.0%) |
+| 2026-12-22 | S1_Master_Breakout_VCP | **FSL.NS** | 304.9 | 304.9 | 286.09 | 351.93 | -0 (-0.0%) |
+| 2026-12-22 | S1_Master_Breakout_VCP | **ALEMBICLTD.NS** | 113.53 | 113.53 | 104.56 | 135.96 | -0 (-0.0%) |
 | 2026-12-22 | S3_Channel_Support_Swing | **ABDL.NS** | 806.0 | 806.0 | 745.63 | 907.58 | +0 (+0.0%) |
 | 2026-12-22 | S3_Channel_Support_Swing | **BANKINDIA.NS** | 162.8 | 162.8 | 151.31 | 182.16 | +0 (+0.0%) |
 | 2026-12-22 | S3_Channel_Support_Swing | **UNOMINDA.NS** | 1342.0 | 1342.0 | 1266.43 | 1460.94 | +0 (+0.0%) |
 | 2026-12-22 | S4_20EMA_Momentum_Pullback | **GODREJAGRO.NS** | 599.75 | 599.75 | 564.3 | 677.74 | +0 (+0.0%) |
-| 2026-12-22 | S4_20EMA_Momentum_Pullback | **AMAGI.NS** | 578.3 | 578.3 | 541.29 | 659.73 | +0 (+0.0%) |
+| 2026-12-22 | S4_20EMA_Momentum_Pullback | **AMAGI.NS** | 578.3 | 578.3 | 541.29 | 659.73 | -0 (-0.0%) |
 | 2026-12-22 | S4_20EMA_Momentum_Pullback | **SUVEN.NS** | 304.45 | 304.45 | 277.44 | 363.88 | +0 (+0.0%) |
-| 2026-12-22 | S4_20EMA_Momentum_Pullback | **LTTS.NS** | 4709.8 | 4709.8 | 4413.52 | 5361.62 | +0 (+0.0%) |
+| 2026-12-22 | S4_20EMA_Momentum_Pullback | **LTTS.NS** | 4709.8 | 4709.8 | 4413.52 | 5361.62 | -0 (-0.0%) |
 | 2026-12-22 | S4_20EMA_Momentum_Pullback | **TCPLPACK.NS** | 4416.5 | 4416.5 | 4059.0 | 5203.0 | +0 (+0.0%) |
-| 2026-12-22 | S4_20EMA_Momentum_Pullback | **YASHO.NS** | 3610.4 | 3610.4 | 3357.56 | 4166.64 | +0 (+0.0%) |
+| 2026-12-22 | S4_20EMA_Momentum_Pullback | **YASHO.NS** | 3610.4 | 3610.4 | 3357.56 | 4166.64 | -0 (-0.0%) |
 | 2026-12-22 | S4_20EMA_Momentum_Pullback | **DYNAMATECH.NS** | 15050.0 | 15050.0 | 14196.2 | 16928.35 | +0 (+0.0%) |
-| 2026-12-22 | S4_20EMA_Momentum_Pullback | **ALEMBICLTD.NS** | 113.53 | 113.53 | 105.46 | 131.29 | +0 (+0.0%) |
+| 2026-12-22 | S4_20EMA_Momentum_Pullback | **ALEMBICLTD.NS** | 113.53 | 113.53 | 105.46 | 131.29 | -0 (-0.0%) |
 | 2026-12-22 | S4_20EMA_Momentum_Pullback | **CARERATING.NS** | 1687.8 | 1687.8 | 1611.85 | 1854.89 | +0 (+0.0%) |
-| 2026-12-22 | S4_20EMA_Momentum_Pullback | **WABAG.NS** | 1891.2 | 1891.2 | 1797.96 | 2096.33 | +0 (+0.0%) |
-| 2026-12-22 | S4_20EMA_Momentum_Pullback | **TEXINFRA.NS** | 129.56 | 129.56 | 121.32 | 147.68 | +0 (+0.0%) |
+| 2026-12-22 | S4_20EMA_Momentum_Pullback | **WABAG.NS** | 1891.2 | 1891.2 | 1797.96 | 2096.33 | -0 (-0.0%) |
+| 2026-12-22 | S4_20EMA_Momentum_Pullback | **TEXINFRA.NS** | 129.56 | 129.56 | 121.32 | 147.68 | -0 (-0.0%) |
 
 ### Mode 1 Closed Trades (Latest 30)
 
