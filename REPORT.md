@@ -1,8 +1,8 @@
 # Dual-Mode All-NSE Paper Trading Report (v4.1 Pro - EOD Precision)
-**Last Updated (IST):** 2026-12-23 22:23 IST | **Stocks Scanned:** 2076 NSE Equities
+**Last Updated (IST):** 2026-12-23 22:44 IST | **Stocks Scanned:** 2076 NSE Equities
 **Run Mode:** `EOD EXECUTION (Confirmed Candle Buys + Closing-Basis SL Active)`
 **Market Regime (Nifty 50 EMA + 18M ROC):** `BOTTOM ZONE AGGRESSIVE (100% Size | 18M ROC: 0.0%)`
-**Signal Funnel:** Raw (S1: 3 | S2: 2 | S3: 4 | S4: 10) -> Master Clean: 5 -> Fundamental Passed: 4 -> Master Bought: 4
+**Signal Funnel:** Raw (S1: 3 | S2: 2 | S3: 4 | S4: 10) -> Master Clean: 1 -> Fundamental Passed: 0 -> Master Bought: 0
 
 ---
 ## MODE 1: Individual 4 Strategies (Unlimited Slots - Rs. 20,000/Trade)
@@ -148,7 +148,7 @@
 | 2026-12-23 | S3_Channel_Support_Swing | **BAJAJHLDNG.NS** | MC:128521Cr,PE:14,Inst:13% | 11548.0 | 11548.0 | 10818.82 | 12770.01 | +0 (+0.0%) |
 | 2026-12-23 | S1_Master_Breakout_VCP | **ACUTAAS.NS** | MC:37046Cr | 4525.0 | 4525.0 | 4242.56 | 5231.11 | +0 (+0.0%) |
 | 2026-12-23 | S3_Channel_Support_Swing | **PRESTIGE.NS** | MC:72250Cr | 1677.4 | 1677.4 | 1572.84 | 1872.98 | +0 (+0.0%) |
-| 2026-12-23 | S4_20EMA_Momentum_Pullback | **BLUESTONE.NS** | MC:11696Cr | 764.35 | 764.35 | 707.9 | 888.54 | +0 (+0.0%) |
+| 2026-12-23 | S4_20EMA_Momentum_Pullback | **BLUESTONE.NS** | MC:11696Cr | 764.35 | 764.35 | 707.9 | 888.54 | -0 (-0.0%) |
 | 2026-12-23 | S4_20EMA_Momentum_Pullback | **CPPLUS.NS** | MC:54394Cr | 4434.0 | 4434.0 | 4127.2 | 5108.96 | +0 (+0.0%) |
 
 ### Mode 2 Closed Trades (Latest 30)
