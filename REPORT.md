@@ -1,8 +1,8 @@
 # Dual-Mode All-NSE Paper Trading Report (v4.1 Pro - EOD Precision)
-**Last Updated (IST):** 2026-12-23 20:37 IST | **Stocks Scanned:** 2076 NSE Equities
+**Last Updated (IST):** 2026-12-23 22:23 IST | **Stocks Scanned:** 2076 NSE Equities
 **Run Mode:** `EOD EXECUTION (Confirmed Candle Buys + Closing-Basis SL Active)`
 **Market Regime (Nifty 50 EMA + 18M ROC):** `BOTTOM ZONE AGGRESSIVE (100% Size | 18M ROC: 0.0%)`
-**Signal Funnel:** Raw (S1: 3 | S2: 2 | S3: 4 | S4: 10) -> Master Clean: 5 -> Fundamental Passed: 0 -> Master Bought: 0
+**Signal Funnel:** Raw (S1: 3 | S2: 2 | S3: 4 | S4: 10) -> Master Clean: 5 -> Fundamental Passed: 4 -> Master Bought: 4
 
 ---
 ## MODE 1: Individual 4 Strategies (Unlimited Slots - Rs. 20,000/Trade)
@@ -19,7 +19,7 @@
 ## MODE 2: Master Smart Bot v4.1 (Strict Fundamentals + Wider Confluence SL)
 | Portfolio | Total | Open | Closed | Win Rate | Deployed (Rs.) | Realized (Rs.) | Unrealized (Rs.) | Overall ROI | Mature ROI (Ex-Today) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **MASTER SMART BOT (v4.1)** | 165 | 119 | 46 | 15.2% (7W/39L) | 8,099,043 | -102,019 | +29,603 | -0.89% | **-0.92%** |
+| **MASTER SMART BOT (v4.1)** | 169 | 123 | 46 | 15.2% (7W/39L) | 8,295,919 | -102,019 | +29,603 | -0.87% | **-0.92%** |
 
 **Mode 2 Quality Check:** Net P&L: Rs. -72,416 | Mature Capital: Rs. 7,905,400 | Avg Win: +15.3% vs Avg Loss: -8.1%
 
@@ -146,6 +146,10 @@
 | 2026-12-23 | S2_MACD_200EMA_Bounce | **FOSECOIND.NS** | MC:4590Cr,PE:40,DE:0.20,Inst:14% | 6060.0 | 6060.0 | 5551.33 | 7077.33 | +0 (+0.0%) |
 | 2026-12-23 | S4_20EMA_Momentum_Pullback | **ASKAUTOLTD.NS** | MC:12297Cr,PE:36,ROE:26%,DE:0.51,Inst:20% | 623.8 | 623.8 | 578.7 | 723.03 | -0 (-0.0%) |
 | 2026-12-23 | S3_Channel_Support_Swing | **BAJAJHLDNG.NS** | MC:128521Cr,PE:14,Inst:13% | 11548.0 | 11548.0 | 10818.82 | 12770.01 | +0 (+0.0%) |
+| 2026-12-23 | S1_Master_Breakout_VCP | **ACUTAAS.NS** | MC:37046Cr | 4525.0 | 4525.0 | 4242.56 | 5231.11 | +0 (+0.0%) |
+| 2026-12-23 | S3_Channel_Support_Swing | **PRESTIGE.NS** | MC:72250Cr | 1677.4 | 1677.4 | 1572.84 | 1872.98 | +0 (+0.0%) |
+| 2026-12-23 | S4_20EMA_Momentum_Pullback | **BLUESTONE.NS** | MC:11696Cr | 764.35 | 764.35 | 707.9 | 888.54 | +0 (+0.0%) |
+| 2026-12-23 | S4_20EMA_Momentum_Pullback | **CPPLUS.NS** | MC:54394Cr | 4434.0 | 4434.0 | 4127.2 | 5108.96 | +0 (+0.0%) |
 
 ### Mode 2 Closed Trades (Latest 30)
 
