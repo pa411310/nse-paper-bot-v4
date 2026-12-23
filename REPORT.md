@@ -1,8 +1,8 @@
 # Dual-Mode All-NSE Paper Trading Report (v4.1 Pro - EOD Precision)
-**Last Updated (IST):** 2026-12-23 17:23 IST | **Stocks Scanned:** 2076 NSE Equities
+**Last Updated (IST):** 2026-12-23 20:37 IST | **Stocks Scanned:** 2076 NSE Equities
 **Run Mode:** `EOD EXECUTION (Confirmed Candle Buys + Closing-Basis SL Active)`
 **Market Regime (Nifty 50 EMA + 18M ROC):** `BOTTOM ZONE AGGRESSIVE (100% Size | 18M ROC: 0.0%)`
-**Signal Funnel:** Raw (S1: 3 | S2: 2 | S3: 4 | S4: 10) -> Master Clean: 9 -> Fundamental Passed: 4 -> Master Bought: 4
+**Signal Funnel:** Raw (S1: 3 | S2: 2 | S3: 4 | S4: 10) -> Master Clean: 5 -> Fundamental Passed: 0 -> Master Bought: 0
 
 ---
 ## MODE 1: Individual 4 Strategies (Unlimited Slots - Rs. 20,000/Trade)
@@ -142,9 +142,9 @@
 | 2026-12-22 | S3_Channel_Support_Swing | **UNOMINDA.NS** | MC:77496Cr,ROE:19%,DE:0.37,Inst:20% | 1342.0 | 1341.2 | 1266.43 | 1460.94 | -30 (-0.1%) |
 | 2026-12-22 | S3_Channel_Support_Swing | **PHOENIXLTD.NS** | MC:79660Cr,DE:0.54,Inst:37% | 2227.0 | 2300.0 | 2088.06 | 2539.05 | +1606 (+3.3%) |
 | 2026-12-22 | S4_20EMA_Momentum_Pullback | **YASHO.NS** | MC:4353Cr,ROE:18% | 3610.4 | 3712.2 | 3357.56 | 4166.64 | +1323 (+2.8%) |
-| 2026-12-23 | S2_MACD_200EMA_Bounce | **INNOVACAP.NS** | MC:5505Cr,PE:33,ROE:15%,DE:0.30,Inst:20% | 962.1 | 962.1 | 895.2 | 1095.9 | +0 (+0.0%) |
+| 2026-12-23 | S2_MACD_200EMA_Bounce | **INNOVACAP.NS** | MC:5505Cr,PE:33,ROE:15%,DE:0.30,Inst:20% | 962.1 | 962.1 | 895.2 | 1095.9 | -0 (-0.0%) |
 | 2026-12-23 | S2_MACD_200EMA_Bounce | **FOSECOIND.NS** | MC:4590Cr,PE:40,DE:0.20,Inst:14% | 6060.0 | 6060.0 | 5551.33 | 7077.33 | +0 (+0.0%) |
-| 2026-12-23 | S4_20EMA_Momentum_Pullback | **ASKAUTOLTD.NS** | MC:12297Cr,PE:36,ROE:26%,DE:0.51,Inst:20% | 623.8 | 623.8 | 578.7 | 723.03 | +0 (+0.0%) |
+| 2026-12-23 | S4_20EMA_Momentum_Pullback | **ASKAUTOLTD.NS** | MC:12297Cr,PE:36,ROE:26%,DE:0.51,Inst:20% | 623.8 | 623.8 | 578.7 | 723.03 | -0 (-0.0%) |
 | 2026-12-23 | S3_Channel_Support_Swing | **BAJAJHLDNG.NS** | MC:128521Cr,PE:14,Inst:13% | 11548.0 | 11548.0 | 10818.82 | 12770.01 | +0 (+0.0%) |
 
 ### Mode 2 Closed Trades (Latest 30)
@@ -409,13 +409,13 @@
 | 2026-12-22 | S4_20EMA_Momentum_Pullback | **CARERATING.NS** | 1687.8 | 1697.4 | 1611.85 | 1854.89 | +106 (+0.6%) |
 | 2026-12-22 | S4_20EMA_Momentum_Pullback | **WABAG.NS** | 1891.2 | 1886.3 | 1797.96 | 2096.33 | -49 (-0.3%) |
 | 2026-12-22 | S4_20EMA_Momentum_Pullback | **TEXINFRA.NS** | 129.56 | 130.49 | 121.32 | 147.68 | +143 (+0.7%) |
-| 2026-12-23 | S1_Master_Breakout_VCP | **CHALET.NS** | 938.3 | 938.3 | 889.43 | 1060.47 | +0 (+0.0%) |
+| 2026-12-23 | S1_Master_Breakout_VCP | **CHALET.NS** | 938.3 | 938.3 | 889.43 | 1060.47 | -0 (-0.0%) |
 | 2026-12-23 | S1_Master_Breakout_VCP | **LUMAXTECH.NS** | 2580.5 | 2580.5 | 2376.96 | 3089.34 | +0 (+0.0%) |
-| 2026-12-23 | S2_MACD_200EMA_Bounce | **INNOVACAP.NS** | 962.1 | 962.1 | 895.2 | 1095.9 | +0 (+0.0%) |
+| 2026-12-23 | S2_MACD_200EMA_Bounce | **INNOVACAP.NS** | 962.1 | 962.1 | 895.2 | 1095.9 | -0 (-0.0%) |
 | 2026-12-23 | S2_MACD_200EMA_Bounce | **FOSECOIND.NS** | 6060.0 | 6060.0 | 5551.33 | 7077.33 | +0 (+0.0%) |
 | 2026-12-23 | S3_Channel_Support_Swing | **PRESTIGE.NS** | 1677.4 | 1677.4 | 1572.84 | 1872.98 | +0 (+0.0%) |
 | 2026-12-23 | S3_Channel_Support_Swing | **BAJAJHLDNG.NS** | 11548.0 | 11548.0 | 10818.82 | 12770.01 | +0 (+0.0%) |
-| 2026-12-23 | S4_20EMA_Momentum_Pullback | **ASKAUTOLTD.NS** | 623.8 | 623.8 | 578.7 | 723.03 | +0 (+0.0%) |
+| 2026-12-23 | S4_20EMA_Momentum_Pullback | **ASKAUTOLTD.NS** | 623.8 | 623.8 | 578.7 | 723.03 | -0 (-0.0%) |
 | 2026-12-23 | S4_20EMA_Momentum_Pullback | **PHOENIXLTD.NS** | 2300.0 | 2300.0 | 2157.68 | 2613.11 | +0 (+0.0%) |
 
 ### Mode 1 Closed Trades (Latest 30)
