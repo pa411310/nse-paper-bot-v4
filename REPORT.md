@@ -1,8 +1,8 @@
 # Dual-Mode All-NSE Paper Trading Report (v4.1 Pro - EOD Precision)
-**Last Updated (IST):** 2026-12-24 17:29 IST | **Stocks Scanned:** 2075 NSE Equities
+**Last Updated (IST):** 2026-12-24 20:32 IST | **Stocks Scanned:** 2075 NSE Equities
 **Run Mode:** `EOD EXECUTION (Confirmed Candle Buys + Closing-Basis SL Active)`
 **Market Regime (Nifty 50 EMA + 18M ROC):** `BOTTOM ZONE AGGRESSIVE (100% Size | 18M ROC: -0.9%)`
-**Signal Funnel:** Raw (S1: 1 | S2: 1 | S3: 0 | S4: 6) -> Master Clean: 5 -> Fundamental Passed: 2 -> Master Bought: 2
+**Signal Funnel:** Raw (S1: 1 | S2: 1 | S3: 0 | S4: 6) -> Master Clean: 3 -> Fundamental Passed: 0 -> Master Bought: 0
 
 ---
 ## MODE 1: Individual 4 Strategies (Unlimited Slots - Rs. 20,000/Trade)
@@ -402,7 +402,7 @@
 | 2026-12-23 | S4_20EMA_Momentum_Pullback | **ASKAUTOLTD.NS** | 623.8 | 609.75 | 578.7 | 723.03 | -450 (-2.2%) |
 | 2026-12-23 | S4_20EMA_Momentum_Pullback | **PHOENIXLTD.NS** | 2300.0 | 2296.9 | 2157.68 | 2613.11 | -25 (-0.1%) |
 | 2026-12-24 | S2_MACD_200EMA_Bounce | **NAZARA.NS** | 377.5 | 377.5 | 341.64 | 449.23 | +0 (+0.0%) |
-| 2026-12-24 | S4_20EMA_Momentum_Pullback | **PAISALO.NS** | 75.64 | 75.64 | 70.32 | 87.34 | +0 (+0.0%) |
+| 2026-12-24 | S4_20EMA_Momentum_Pullback | **PAISALO.NS** | 75.64 | 75.64 | 70.32 | 87.34 | -0 (-0.0%) |
 | 2026-12-24 | S4_20EMA_Momentum_Pullback | **NEPHROPLUS.NS** | 694.4 | 694.4 | 663.15 | 763.15 | +0 (+0.0%) |
 | 2026-12-24 | S4_20EMA_Momentum_Pullback | **LICHSGFIN.NS** | 572.0 | 572.0 | 534.6 | 654.28 | +0 (+0.0%) |
 

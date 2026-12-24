@@ -325,6 +325,6 @@ trade_id,strategy,stock,status,buy_date,buy_price,qty,stop_loss,target,sell_date
 324,S4_20EMA_Momentum_Pullback,ASKAUTOLTD.NS,OPEN,2026-12-23,623.8,32,578.7,723.03,,,,609.75,-449.6,-2.25,TechPure-v4.1
 325,S4_20EMA_Momentum_Pullback,PHOENIXLTD.NS,OPEN,2026-12-23,2300.0,8,2157.68,2613.11,,,,2296.9,-24.8,-0.13,TechPure-v4.1
 326,S2_MACD_200EMA_Bounce,NAZARA.NS,OPEN,2026-12-24,377.5,52,341.64,449.23,,,,377.5,0.0,0.0,TechPure-v4.1
-327,S4_20EMA_Momentum_Pullback,PAISALO.NS,OPEN,2026-12-24,75.64,264,70.32,87.34,,,,75.64,0.0,0.0,TechPure-v4.1
+327,S4_20EMA_Momentum_Pullback,PAISALO.NS,OPEN,2026-12-24,75.64,264,70.32,87.34,,,,75.64,-0.0,-0.0,TechPure-v4.1
 328,S4_20EMA_Momentum_Pullback,NEPHROPLUS.NS,OPEN,2026-12-24,694.4,28,663.15,763.15,,,,694.4,0.0,0.0,TechPure-v4.1
 329,S4_20EMA_Momentum_Pullback,LICHSGFIN.NS,OPEN,2026-12-24,572.0,34,534.6,654.28,,,,572.0,0.0,0.0,TechPure-v4.1
