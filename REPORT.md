@@ -1,5 +1,5 @@
 # Dual-Mode All-NSE Paper Trading Report (v4.1 Pro - EOD Precision)
-**Last Updated (IST):** 2026-12-24 22:44 IST | **Stocks Scanned:** 2075 NSE Equities
+**Last Updated (IST):** 2026-12-25 17:20 IST | **Stocks Scanned:** 2075 NSE Equities
 **Run Mode:** `EOD EXECUTION (Confirmed Candle Buys + Closing-Basis SL Active)`
 **Market Regime (Nifty 50 EMA + 18M ROC):** `BOTTOM ZONE AGGRESSIVE (100% Size | 18M ROC: -0.9%)`
 **Signal Funnel:** Raw (S1: 1 | S2: 1 | S3: 0 | S4: 6) -> Master Clean: 3 -> Fundamental Passed: 0 -> Master Bought: 0
@@ -9,19 +9,19 @@
 | Strategy | Total | Open | Closed | Win Rate | Deployed (Rs.) | Realized (Rs.) | Unrealized (Rs.) | Overall ROI | Mature ROI (Ex-Today) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **S1_Master_Breakout_VCP** | 91 | 57 | 34 | 8.8% (3W/31L) | 1,736,462 | -25,687 | +12,254 | -0.77% | **-0.77%** |
-| **S2_MACD_200EMA_Bounce** | 28 | 22 | 6 | 33.3% (2W/4L) | 536,769 | -1,880 | -7,183 | -1.69% | **-1.75%** |
+| **S2_MACD_200EMA_Bounce** | 28 | 22 | 6 | 33.3% (2W/4L) | 536,769 | -1,880 | -7,183 | -1.69% | **-1.69%** |
 | **S3_Channel_Support_Swing** | 25 | 18 | 7 | 14.3% (1W/6L) | 480,060 | -7,427 | -413 | -1.63% | **-1.63%** |
-| **S4_20EMA_Momentum_Pullback** | 185 | 125 | 60 | 21.7% (13W/47L) | 3,542,347 | -33,093 | +3,925 | -0.82% | **-0.84%** |
+| **S4_20EMA_Momentum_Pullback** | 185 | 125 | 60 | 21.7% (13W/47L) | 3,542,347 | -33,093 | +3,925 | -0.82% | **-0.82%** |
 
-**Mode 1 Total:** Net P&L: Rs. -59,505 | Overall ROI: -0.95% | Mature ROI: **-0.96%** | Avg Win: +16.1% vs Avg Loss: -7.5%
+**Mode 1 Total:** Net P&L: Rs. -59,505 | Overall ROI: -0.95% | Mature ROI: **-0.95%** | Avg Win: +16.1% vs Avg Loss: -7.5%
 
 ---
 ## MODE 2: Master Smart Bot v4.1 (Strict Fundamentals + Wider Confluence SL)
 | Portfolio | Total | Open | Closed | Win Rate | Deployed (Rs.) | Realized (Rs.) | Unrealized (Rs.) | Overall ROI | Mature ROI (Ex-Today) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **MASTER SMART BOT (v4.1)** | 171 | 116 | 55 | 14.5% (8W/47L) | 8,395,881 | -119,514 | +7,913 | -1.33% | **-1.35%** |
+| **MASTER SMART BOT (v4.1)** | 171 | 116 | 55 | 14.5% (8W/47L) | 8,395,881 | -119,514 | +7,913 | -1.33% | **-1.33%** |
 
-**Mode 2 Quality Check:** Net P&L: Rs. -111,601 | Mature Capital: Rs. 8,295,919 | Avg Win: +15.5% vs Avg Loss: -7.9%
+**Mode 2 Quality Check:** Net P&L: Rs. -111,601 | Mature Capital: Rs. 8,395,881 | Avg Win: +15.5% vs Avg Loss: -7.9%
 
 ### Mode 2 Active Positions (Master Bot v4.1)
 
